@@ -12,6 +12,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@500;700;800&family=Noto+Sans+Sinhala:wght@400;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Lunu Mirisa","servesCuisine":"Sri Lankan","hasMenu":"#menu","address":[{"@type":"PostalAddress","streetAddress":"120 Dehiwala Road","addressLocality":"Boralesgamuwa"},{"@type":"PostalAddress","addressLocality":"Karapitiya, Galle"},{"@type":"PostalAddress","streetAddress":"Madiwela Road","addressLocality":"Embuldeniya"}]}</script>
 <style>
+s.ch,.chd{display:inline-block;width:1em;height:1em;vertical-align:-.12em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23e5242b' d='M19 3c-1 .5-1.6 1.2-1.8 2C13 6 4 11 3 21c8-1 14-9 16-14 .8-.4 1.5-1 2-2-.6-.5-1.4-.8-2-2z'/%3E%3Cpath fill='%233ddc3a' d='M17.4 5c-.2-1.3.4-2.3 1.7-3 .1 1.3-.4 2.3-1.7 3z'/%3E%3C/svg%3E") center/contain no-repeat;text-decoration:none}
 :root{--ink:#0a0807;--coal:#17120f;--chili:#e5242b;--leaf:#3ddc3a;--gold:#f0bd74;--page:#dfe6c6;--pagedk:#1d3a22;--fh:'Abhaya Libre','Noto Sans Sinhala',serif;--fb:'Poppins','Noto Sans Sinhala',sans-serif}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
@@ -35,19 +36,25 @@ nav .links a{text-decoration:none;opacity:.85}nav .links a:hover{color:var(--gol
 #cartBtn b{background:var(--chili);border-radius:99px;padding:0 .5rem;margin-inline-start:.3rem}
 @media(max-width:760px){nav .links{display:none}nav .chip:first-of-type{margin-inline-start:auto}}
 /* hero */
-.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:7rem 5vw 4rem;position:relative;overflow:hidden;max-width:none}
+.hero{min-height:100svh;display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;text-align:left;padding:7rem 5vw 4rem;position:relative;overflow:hidden;max-width:none}
 .hero:before{content:"";position:absolute;width:90vmin;height:90vmin;border-radius:50%;background:radial-gradient(#e5242b44,transparent 62%);animation:breathe 5s ease-in-out infinite}
-.logo{width:min(46vmin,380px);border-radius:50%;position:relative;animation:neon 1.8s steps(1) .3s both,float 6s ease-in-out 2.2s infinite;box-shadow:0 0 70px #e5242b55}
+.logo{width:min(30vmin,230px);position:relative;animation:neon 1.8s steps(1) .3s both;filter:drop-shadow(0 0 28px #e5242b99)}
+.plate{position:relative;aspect-ratio:1;width:min(100%,560px);justify-self:center;border-radius:50%;background:radial-gradient(#3b2a1c,#120d09);box-shadow:0 0 0 10px #ffffff0d,0 0 0 11px var(--gold),0 40px 90px #000,0 0 120px #e5242b55;overflow:hidden;animation:pop 1.2s cubic-bezier(.2,.8,.2,1) 1.4s both}
+.plate img{width:100%;height:100%;object-fit:cover;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes pop{from{opacity:0;transform:scale(.6) rotate(-30deg)}}
+.tag{position:absolute;background:var(--chili);color:#fff;padding:.5rem 1rem;border-radius:99px;font-weight:600;font-size:.85rem;box-shadow:0 8px 30px #000a;animation:float 5s ease-in-out infinite;z-index:3}
+.pwrap{position:relative;display:grid;place-items:center}
+@media(max-width:860px){.hero{grid-template-columns:1fr;text-align:center}.hero .ctas{justify-content:center}.hero p{margin-inline:auto}}
 @keyframes neon{0%{opacity:0;filter:brightness(.3)}8%{opacity:1}12%{opacity:.2}20%{opacity:1}26%{opacity:.4}34%,100%{opacity:1;filter:brightness(1)}}
 @keyframes float{50%{transform:translateY(-10px) rotate(1.2deg)}}
 @keyframes breathe{50%{transform:scale(1.12);opacity:.7}}
-.hero h1{font-size:clamp(2.4rem,7.5vw,5.6rem);margin:1.2rem 0 .3rem;position:relative}
+.hero h1{font-size:clamp(2.6rem,6vw,5.2rem);margin:1.2rem 0 .8rem;position:relative}
 .hero h1 span{display:inline-block;opacity:0;transform:translateY(40px) rotate(4deg);animation:rise .8s cubic-bezier(.2,.8,.2,1) forwards}
 @keyframes rise{to{opacity:1;transform:none}}
-.hero p{max-width:34rem;margin:0 auto 1.6rem;opacity:.85;position:relative}
-.hero .ctas{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;position:relative}
+.hero p{max-width:34rem;margin:0 0 1.6rem;opacity:.85;position:relative}
+.hero .ctas{display:flex;gap:1rem;flex-wrap:wrap;position:relative}
 .chilis{position:absolute;inset:0;pointer-events:none}
-.chilis i{position:absolute;font-style:normal;font-size:1.6rem;animation:drift linear infinite;opacity:.55}
+.chilis i{position:absolute;width:26px;height:26px;animation:drift linear infinite;opacity:.55}
 @keyframes drift{from{transform:translateY(105vh) rotate(0)}to{transform:translateY(-15vh) rotate(360deg)}}
 .marquee{overflow:hidden;background:var(--chili);padding:.7rem 0;transform:rotate(-1.2deg);margin:-1rem -2vw 0;position:relative;z-index:2}
 .marquee div{display:flex;gap:2.5rem;width:max-content;font:700 1.4rem var(--fh);animation:slide 28s linear infinite}
@@ -63,24 +70,25 @@ input[type=range]{width:100%;max-width:420px;accent-color:var(--chili);height:2r
 .tools{display:flex;gap:.8rem;flex-wrap:wrap;margin:1rem 0 2rem}
 .tools input{flex:1;min-width:200px;padding:.7rem 1.1rem;border-radius:999px;border:1px solid #ffffff40;background:#ffffff10;color:#fff;font:inherit}
 .stage{perspective:2200px;display:flex;justify-content:center}
-.book{position:relative;width:min(94vw,920px);aspect-ratio:1.38;transform:translateX(-25%);transition:transform .8s}
+.book{container-type:inline-size;position:relative;width:min(94vw,980px);aspect-ratio:1.5;transform:translateX(-25%);transition:transform .8s}
 .book.open{transform:none}.book.end{transform:translateX(25%)}
 .leaf{position:absolute;inset:0 0 0 50%;transform-origin:left;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.5,.1,.2,1);cursor:pointer}
 .leaf.f{transform:rotateY(-180deg)}
-.pg{position:absolute;inset:0;backface-visibility:hidden;background:var(--page);color:#1b2a17;padding:clamp(.6rem,2.2vw,1.8rem);overflow:hidden;box-shadow:inset 18px 0 28px -18px #0006,0 20px 40px #000a;border-radius:0 12px 12px 0}
+.pg{position:absolute;inset:0;backface-visibility:hidden;background:var(--page);color:#1b2a17;padding:3.2cqw 3.4cqw;font-size:1.5cqw;overflow:hidden;box-shadow:inset 18px 0 28px -18px #0006,0 20px 40px #000a;border-radius:0 12px 12px 0}
 .pg.b{transform:rotateY(180deg);border-radius:12px 0 0 12px;box-shadow:inset -18px 0 28px -18px #0006}
 .pg.cover{background:radial-gradient(circle at 50% 40%,#2a1410,#0a0807);color:#fff;display:grid;place-items:center;text-align:center;border:3px solid var(--gold);border-radius:0 12px 12px 0}
 .pg.cover img{width:62%;border-radius:50%}
-.pg h3{font-size:clamp(1.1rem,2.8vw,2rem);color:var(--pagedk);border-bottom:2px solid #1d3a2233;margin-bottom:.4rem}
-.it{display:grid;grid-template-columns:1fr auto;align-items:center;gap:.1rem .5rem;padding:.22rem 0;font-size:clamp(.62rem,1.55vw,.95rem);border-bottom:1px dotted #1d3a2244;line-height:1.3}
-.it b{font-weight:600}.it small{grid-column:1;opacity:.75}
-.add{background:var(--pagedk);color:#fff;border:0;border-radius:99px;padding:.1rem .65rem;font-size:.9em;grid-row:1/3;grid-column:2}
+.pg h3{font-size:3.4cqw;color:var(--pagedk);border-bottom:2px solid #1d3a2233;margin-bottom:.4rem}
+.it{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:0 1.2cqw;padding:.22rem 0;font-size:2.1cqw;border-bottom:1px dotted #1d3a2244;line-height:1.3;padding:1.25cqw 0}
+.it b{font-weight:600;grid-column:1}.it small{grid-column:1;grid-row:2;opacity:.9;font-size:2cqw}.it>span{grid-column:2;grid-row:1/3;font-weight:600;white-space:nowrap}
+.add{background:var(--pagedk);color:#fff;border:0;border-radius:99px;padding:.15em .8em;font-size:2.2cqw;grid-row:1/3;grid-column:3}
 .add:active{transform:scale(.88)}
 .hint{text-align:center;margin-top:1.4rem;opacity:.7;font-size:.9rem}
 .flipnav{display:flex;justify-content:center;gap:1rem;margin-top:1rem}
 .list{display:none;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem}
 .list.on{display:grid}.list .it{background:var(--page);color:#1b2a17;padding:.9rem 1rem;border-radius:14px;font-size:1rem}
 .menu-list .stage,.menu-list .flipnav,.menu-list .hint{display:none}
+if(innerWidth<700){$("#view").dataset.on="1";lv()}
 /* branches */
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
 .card{background:var(--coal);border:1px solid #ffffff1a;border-radius:22px;padding:1.6rem;position:relative;transition:transform .3s,border-color .3s}
@@ -106,6 +114,11 @@ footer img{width:80px;border-radius:50%}
 .toast.on{transform:translate(-50%,0)}
 .rv{opacity:0;transform:translateY(30px);transition:1s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv,.hero h1 span{opacity:1;transform:none}}
+.gal{display:flex;gap:1.2rem;overflow-x:auto;padding:1rem 5vw 2rem;scroll-snap-type:x mandatory}
+.gal figure{flex:0 0 min(70vw,300px);scroll-snap-align:center;border-radius:26px;overflow:hidden;position:relative;aspect-ratio:3/4;background:#1c1510;transition:transform .4s}
+.gal figure:hover{transform:translateY(-10px) rotate(-1.5deg)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .8s}.gal figure:hover img{transform:scale(1.12)}
+.gal figcaption{position:absolute;inset:auto 0 0;padding:2rem 1rem 1rem;background:linear-gradient(transparent,#000d);font:700 1.5rem var(--fh)}
 </style>
 </head>
 <body>
@@ -118,15 +131,18 @@ footer img{width:80px;border-radius:50%}
 
 <header class="hero" id="top">
   <div class="chilis" aria-hidden="true"></div>
-  <div>
-    <img class="logo" src="assets/logo.webp" alt="Lunu Mirisa – ගමේ රසට ගමේ කෑම" width="380" height="380">
-    <h1 aria-label="ගමේ රසට ගමේ කෑම"><span style="animation-delay:1.6s">ගමේ රසට</span> <span style="animation-delay:1.9s">ගමේ කෑම</span></h1>
+  <div style="position:relative">
+    <img class="logo" src="assets/logo.webp" alt="Lunu Mirisa – ගමේ රසට ගමේ කෑම" width="230" height="230">
+    <h1><span style="animation-delay:1.6s">Village food</span> <span style="animation-delay:1.9s">that bites</span> <span style="animation-delay:2.2s">back.</span></h1>
     <p data-t="heroP">Rice &amp; curry the way the village cooks it: hand-ground spices, slow fires, plates that bite back.</p>
     <div class="ctas"><a class="btn" href="#menu" data-t="seeMenu">Open the menu book</a><a class="btn ghost" href="#spice" data-t="howHot">How hot can you go?</a></div>
   </div>
+  <div class="pwrap"><div class="plate" id="plate"><img src="https://lunumirisa.lk/wp-content/uploads/2026/07/ChatGPT-Image-Jul-22-2026-04_19_08-PM.png" alt="" fetchpriority="high" onerror="this.style.display='none'"></div>
+    <span class="tag" style="top:8%;left:2%">3 branches</span><span class="tag" style="bottom:10%;right:0;background:var(--pagedk);animation-delay:-2s">Pinnacle Award 2025</span></div>
 </header>
 <div class="marquee" aria-hidden="true"><div id="mq"></div></div>
 
+<section style="padding-bottom:0" class="rv"><h2>From our kitchen</h2></section><div class="gal"><figure><img loading="lazy" onerror="this.style.display='none'" src="https://lunumirisa.lk/wp-content/uploads/2026/07/ChatGPT-Image-Jul-22-2026-04_19_08-PM.png" alt="Village Food Platter"><figcaption>Village Food Platter</figcaption></figure><figure><img loading="lazy" onerror="this.style.display='none'" src="https://lunumirisa.lk/wp-content/uploads/2026/07/ChatGPT-Image-Jul-22-2026-04_21_16-PM.png" alt="Rice & Curry"><figcaption>Rice & Curry</figcaption></figure><figure><img loading="lazy" onerror="this.style.display='none'" src="https://lunumirisa.lk/wp-content/uploads/2026/07/ChatGPT-Image-Jul-22-2026-04_31_34-PM.png" alt="Special Spice Platter"><figcaption>Special Spice Platter</figcaption></figure><figure><img loading="lazy" onerror="this.style.display='none'" src="https://lunumirisa.lk/wp-content/uploads/2026/07/ChatGPT-Image-Jul-22-2026-04_16_14-PM.png" alt="Healthy Plate"><figcaption>Healthy Plate</figcaption></figure><figure><img loading="lazy" onerror="this.style.display='none'" src="https://lunumirisa.lk/wp-content/uploads/2026/07/ChatGPT-Image-Jul-22-2026-04_46_22-PM.png" alt="Beetroot Curry"><figcaption>Beetroot Curry</figcaption></figure><figure><img loading="lazy" onerror="this.style.display='none'" src="https://lunumirisa.lk/wp-content/uploads/2026/07/ChatGPT-Image-Jul-22-2026-04_25_24-PM.png" alt="Grilled Platter"><figcaption>Grilled Platter</figcaption></figure></div>
 <div class="spice" id="spice"><section class="rv"><div class="in">
   <h2 data-t="spiceH">How hot are you today?</h2>
   <p data-t="spiceP">Slide to your spice level. We’ll pick a dish that matches.</p>
@@ -157,10 +173,10 @@ footer img{width:80px;border-radius:50%}
     <div class="trophy"><div class="y">♥</div><h3>People’s Excellence</h3><p>Voted by our own customers for quality, taste and service.</p></div>
   </div>
   <div class="grid" style="margin-top:2rem">
-    <div class="card"><h3>🔥 <span data-t="s1">Friendly service</span></h3><p data-t="s1p">Warm Sri Lankan hospitality, every visit.</p></div>
-    <div class="card"><h3>🍺 BYOB</h3><p data-t="s2p">Bring your own drinks to go with the heat.</p></div>
-    <div class="card"><h3>🌿 <span data-t="s3">Healthy food</span></h3><p data-t="s3p">Fresh, natural, locally sourced ingredients.</p></div>
-    <div class="card"><h3>🛵 <span data-t="s4">Quick delivery</span></h3><p data-t="s4p">Order on WhatsApp and we bring it hot.</p></div>
+    <div class="card"><h3><span data-t="s1">Friendly service</span></h3><p data-t="s1p">Warm Sri Lankan hospitality, every visit.</p></div>
+    <div class="card"><h3>BYOB</h3><p data-t="s2p">Bring your own drinks to go with the heat.</p></div>
+    <div class="card"><h3><span data-t="s3">Healthy food</span></h3><p data-t="s3p">Fresh, natural, locally sourced ingredients.</p></div>
+    <div class="card"><h3><span data-t="s4">Quick delivery</span></h3><p data-t="s4p">Order on WhatsApp and we bring it hot.</p></div>
   </div>
 </section>
 
@@ -198,13 +214,13 @@ const MENU={
 const T={si:{nav1:"රස මට්ටම",nav2:"මෙනුව",nav3:"ශාඛා",nav4:"සම්මාන",nav5:"මේසයක්",cart:"ඇණවුම",heroP:"ගමේ ක්‍රමයට හදපු බත් සහ ව්‍යංජන, අතින් අඹරපු කුළුබඩු සමඟ.",seeMenu:"මෙනුව බලන්න",howHot:"කොච්චර රසද?",spiceH:"අද කොච්චර සැර ඕනද?",spiceP:"සැර මට්ටම තෝරන්න. ගැලපෙන කෑමක් අපි කියමු.",menuH:"අපේ මෙනුව",menuP:"පිටු පෙරළන්න, + ඔබා ඇණවුමට එකතු කරන්න. මිල නියැදි පමණි.",listView:"ලැයිස්තුව",hint:"පිටුවේ කෙළවර ඔබා පෙරළන්න.",brH:"ඔබට ළඟම ලුණු මිරිස",awH:"ආදරයෙන් ලත් සම්මාන",rsH:"මේසයක් හෝ පාටි ට්‍රේ එකක්",send:"WhatsApp වලින් යවන්න",sendWa:"WhatsApp වලින් ඇණවුම යවන්න",s1:"මිත්‍රශීලී සේවය",s1p:"සැම වාරයකම උණුසුම් සත්කාරය.",s2p:"සැරට ගැලපෙන බීම ගෙන එන්න.",s3:"සෞඛ්‍ය සම්පන්න",s3p:"නැවුම්, දේශීය අමුද්‍රව්‍ය.",s4:"වේගවත් බෙදාහැරීම",s4p:"WhatsApp වලින් ඇණවුම් කරන්න."}};
 const $=s=>document.querySelector(s),rs=n=>"Rs. "+n.toLocaleString();
 const flat=Object.entries(MENU).flatMap(([c,a])=>a.map(([n,p,s])=>({n,p,s,c})));
-const hot=s=>"🌶️".repeat(s)||"";
+const hot=s=>'<s class="ch"></s>'.repeat(s);
 /* language */
 const en={};document.querySelectorAll("[data-t]").forEach(e=>en[e.dataset.t]=e.textContent);
 let si=false;$("#lang").onclick=()=>{si=!si;document.querySelectorAll("[data-t]").forEach(e=>{const k=e.dataset.t;e.textContent=si&&T.si[k]?T.si[k]:en[k]});$("#lang").textContent=si?"English":"සිංහල";document.documentElement.lang=si?"si":"en"};
 /* ambient chilis + marquee */
-$(".chilis").innerHTML=Array.from({length:12},(_,i)=>`<i style="left:${i*8.5}%;animation-duration:${9+i%5*3}s;animation-delay:-${i*2}s">🌶️</i>`).join("");
-const mq=flat.map(d=>d.n).join(" 🌶️ ");$("#mq").innerHTML=`<span>${mq} 🌶️</span><span>${mq} 🌶️</span>`;
+$(".chilis").innerHTML=Array.from({length:10},(_,i)=>`<i class="chd" style="left:${i*10}%;animation-duration:${10+i%5*3}s;animation-delay:-${i*2}s"></i>`).join("");
+const mq=flat.map(d=>d.n).join(" ✦ ");$("#mq").innerHTML=`<span>${mq} ✦</span><span>${mq} ✦</span>`;
 /* cart */
 let cart={};const save=()=>{try{localStorage.lm=JSON.stringify(cart)}catch(e){}};try{cart=JSON.parse(localStorage.lm||"{}")}catch(e){}
 function toast(t){const e=$("#toast");e.textContent=t;e.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("on"),1500)}
@@ -214,19 +230,21 @@ document.addEventListener("click",e=>{const t=e.target;if(t.dataset.add){e.stopP
 $("#cartBtn").onclick=()=>$("#cart").classList.add("on");$("#cc").onclick=()=>$("#cart").classList.remove("on");
 $("#wa").onclick=()=>{const k=Object.keys(cart);if(!k.length)return toast("Add a dish first");let tot=0;const l=k.map(n=>{const d=flat.find(x=>x.n==n);tot+=d.p*cart[n];return`• ${cart[n]} × ${n}`}).join("\n");open(`https://wa.me/${WA}?text=${encodeURIComponent("Hi Lunu Mirisa, I'd like to order:\n"+l+"\nTotal: "+rs(tot))}`)};
 /* spice picker */
-function pick(){const s=+$("#sp").value;$("#meter").textContent=hot(s);const o=flat.filter(d=>d.s==s),d=o[Math.floor(Math.random()*o.length)];$("#pick").innerHTML=`<small>${["Gentle","Warm","Village-hot","Fiery","Lunu Mirisa level"][s-1]}</small><h3>${d.n}</h3><span>${hot(d.s)} · ${rs(d.p)}</span><button class="btn" data-add="${d.n}">Add to order</button>`}
+function pick(){const s=+$("#sp").value;$("#meter").innerHTML=hot(s);const o=flat.filter(d=>d.s==s),d=o[Math.floor(Math.random()*o.length)];$("#pick").innerHTML=`<small>${["Gentle","Warm","Village-hot","Fiery","Lunu Mirisa level"][s-1]}</small><h3>${d.n}</h3><span>${hot(d.s)} · ${rs(d.p)}</span><button class="btn" data-add="${d.n}">Add to order</button>`}
 $("#sp").oninput=pick;pick();
 /* flip book */
 const row=d=>`<div class="it"><b>${d.n}</b><small>${hot(d.s)}</small><span>${rs(d.p)}</span><button class="add" data-add="${d.n}" aria-label="Add ${d.n}">+</button></div>`;
 const cats=Object.keys(MENU),pg=c=>`<h3>${c}</h3>`+flat.filter(d=>d.c==c).map(row).join("");
 const half=(c,a,b)=>`<h3>${c}</h3>`+flat.filter(d=>d.c==c).slice(a,b).map(row).join("");
 const P=[`<div class="pg cover"><div><img src="assets/logo.webp" alt=""><h3 style="color:#fff;border:0;margin-top:1rem">Menu</h3></div></div>`,
- `<div class="pg b"><h3>Our story</h3><p style="font-size:clamp(.65rem,1.6vw,1rem)">Village food is an experience that brings people together. Every plate uses local spices, old family recipes and a lot of patience.</p><p style="margin-top:.6rem;font-size:clamp(.6rem,1.4vw,.9rem)">🌶️ = spice level, 1 to 5.</p></div>`,
+ `<div class="pg b"><h3>Our story</h3><p style="font-size:1.6cqw">Village food is an experience that brings people together. Every plate uses local spices, old family recipes and a lot of patience.</p><p style="margin-top:.6rem;font-size:1.4cqw"><s class="ch"></s> = spice level, 1 to 5.</p></div>`,
  `<div class="pg">${pg(cats[0])}</div>`,
  `<div class="pg b">${half(cats[1],0,5)}</div>`,
  `<div class="pg">${half(cats[1],5,9).replace("<h3>Curries</h3>","<h3>Curries, continued</h3>")}</div>`,
- `<div class="pg b">${pg(cats[2])}</div>`,
- `<div class="pg">${pg(cats[3])}</div>`,
+ `<div class="pg b">${half(cats[2],0,4)}</div>`,
+ `<div class="pg">${half(cats[2],4,8).replace("<h3>Sambols & Hot Bites</h3>","<h3>Hot bites, continued</h3>")}</div>`,
+ `<div class="pg b">${pg(cats[3])}</div>`,
+ `<div class="pg"><h3>Build your plate</h3><p style="font-size:1.6cqw">Pick rice, two curries, a mallum and a sambola. Tap + on each, then send the order on WhatsApp.</p></div>`,
  `<div class="pg b cover" style="display:grid;place-items:center;text-align:center"><div><h3 style="color:#fff;border:0">ස්තූතියි</h3><p>Thank you. Come hungry.</p></div></div>`];
 const L=[];for(let i=0;i<P.length;i+=2){const l=document.createElement("div");l.className="leaf";l.style.zIndex=P.length-i;l.innerHTML=P[i]+P[i+1].replace('class="pg b cover"','class="pg b cover"');l.tabIndex=0;L.push(l);$("#book").append(l)}
 let cur=0;function go(d){const n=cur+d;if(n<0||n>L.length)return;if(d>0){L[cur].classList.add("f");L[cur].style.zIndex=cur+1}else{L[n].classList.remove("f");L[n].style.zIndex=P.length-n*2}cur=n;const b=$("#book");b.className="book"+(cur>0&&cur<L.length?" open":cur==L.length?" end":"")}
@@ -240,6 +258,7 @@ function st(b){if(!b.h)return["u","Call to confirm hours"];const h=+new Date().t
 $("#br").innerHTML=BR.map(b=>{const[s,t]=st(b);return`<div class="card rv"><h3>${b.n}</h3><span class="state ${s}">${t}</span><p>${b.a}</p><div class="row">${b.p?`<a class="btn" href="tel:${b.p}">Call</a>`:""}<a class="btn ghost" target="_blank" rel="noopener" href="https://maps.google.com/?q=${encodeURIComponent("Lunu Mirisa "+b.a)}">Directions</a></div></div>`}).join("");
 $("#rb").innerHTML=BR.map(b=>`<option>${b.n}</option>`).join("");
 $("#rf").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);open(`https://wa.me/${WA}?text=${encodeURIComponent(`Hi Lunu Mirisa! ${f.get("t")} at ${f.get("b")}\nName: ${f.get("n")}\nWhen: ${f.get("d")}\nGuests: ${f.get("g")}\n${f.get("m")}`)}`)};
+document.addEventListener('pointermove',e=>{const p=$('#plate');if(!p)return;const x=(e.clientX/innerWidth-.5)*10,y=(e.clientY/innerHeight-.5)*-10;p.style.transform=`perspective(900px) rotateY(${x}deg) rotateX(${y}deg)`});
 /* reveal */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll(".rv").forEach(e=>io.observe(e));
 draw();
