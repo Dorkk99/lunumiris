@@ -60,7 +60,7 @@ nav .links a{text-decoration:none;opacity:.85}nav .links a:hover{color:var(--gol
 .marquee div{display:flex;gap:2.5rem;width:max-content;font:700 1.4rem var(--fh);animation:slide 28s linear infinite}
 @keyframes slide{to{transform:translateX(-50%)}}
 /* spice */
-.spice{background:var(--coal);max-width:none;text-align:center}
+.spice{background:linear-gradient(#17120fe6,#17120fe6),url(assets/spread.jpg) center/cover,var(--coal);max-width:none;text-align:center}
 .spice .in{max-width:780px;margin:auto}
 input[type=range]{width:100%;max-width:420px;accent-color:var(--chili);height:2rem}
 .meter{font-size:2.4rem;letter-spacing:.2rem;min-height:3rem;filter:drop-shadow(0 0 10px #e5242b)}
@@ -135,7 +135,7 @@ footer img{width:80px;border-radius:50%}
 .step svg{width:96px;height:96px;fill:none;stroke:var(--gold);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 .step svg *{stroke-dasharray:220;stroke-dashoffset:220}.rv.in .step svg *,.step.in svg *{animation:draw 2.2s ease forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
-.band{min-height:70vh;display:grid;place-items:center;text-align:center;padding:6rem 6vw;background:linear-gradient(#0a0807cc,#0a080799),var(--bg) center/cover fixed}
+.band{min-height:70vh;display:grid;place-items:center;text-align:center;padding:6rem 6vw;background:linear-gradient(#0a0807cc,#0a080799),url(assets/kitchen.jpg) center/cover fixed,var(--bg) center/cover fixed}
 .band h2{font-size:clamp(2.6rem,8vw,6rem);max-width:12ch;margin-inline:auto;text-shadow:0 0 40px #e5242b88}
 @media(max-width:900px){.band{background-attachment:scroll}}
 .th{width:6.4cqw;height:6.4cqw;border-radius:50%;object-fit:cover;grid-column:1;grid-row:1/3;border:2px solid #1d3a2255}
@@ -180,7 +180,7 @@ footer img{width:80px;border-radius:50%}
   <div class="pick" id="pick"></div>
 </div></section></div>
 
-<section class="rv"><h2>From mortar to plate</h2><div class="steps">
+<section class="rv" style="background:linear-gradient(#0a0807e8,#0a0807e8),url(assets/spices.jpg) center/cover;border-radius:28px"><h2>From mortar to plate</h2><div class="steps">
 <div class="step"><svg viewBox="0 0 64 64"><path d="M10 28h44c0 15-9 24-22 24S10 43 10 28z"/><path d="M42 6L30 30"/><path d="M20 58h24"/></svg><h3>Grind</h3><p>Spices crushed by hand, fresh for each batch.</p></div>
 <div class="step"><svg viewBox="0 0 64 64"><path d="M12 30h40v16a8 8 0 01-8 8H20a8 8 0 01-8-8z"/><path d="M8 30h48"/><path d="M24 8c-5 5 5 7 0 12M38 8c-5 5 5 7 0 12"/></svg><h3>Simmer</h3><p>Slow fires and patient pots, the village way.</p></div>
 <div class="step"><svg viewBox="0 0 64 64"><path d="M6 36C14 18 50 18 58 36 50 52 14 52 6 36z"/><path d="M32 22v26M32 34l-9-6M32 40l9-6"/></svg><h3>Serve</h3><p>Hot on a plate, with the spice you asked for.</p></div></div></section>
