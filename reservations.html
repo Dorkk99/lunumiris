@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reserve a table | Lunu Mirisa</title><meta name="description" content="Reserve a table or a party tray at Lunu Mirisa. We call you to confirm your table and time.">
+<meta property="og:title" content="Reserve a table | Lunu Mirisa"><meta property="og:image" content="assets/logo.webp"><link rel="icon" href="assets/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@500;700;800&family=Noto+Sans+Sinhala:wght@400;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body data-page="reserve"><main>
+
+<section class="ph" style="padding-bottom:2rem"><div class="aur"><i></i><i></i><i></i></div><div class="wrap" style="position:relative;z-index:2"><span class="eyebrow">Reservations</span><h1 class="split">Save your <span class="grad">spot.</span></h1></div></section>
+<section style="padding-top:1rem"><div class="wrap rg">
+<aside class="info"><h2 style="font-size:2.4rem;margin-bottom:1rem">How it works</h2>
+<div class="hw"><b>1</b><div><h3>Send your request</h3><p>Pick a branch, a day and a time. It takes about 30 seconds.</p></div></div>
+<div class="hw"><b>2</b><div><h3>We call you</h3><p>Our team phones you to confirm, and to choose your table and exact time.</p></div></div>
+<div class="hw"><b>3</b><div><h3>Your table is held</h3><p>Once confirmed, the table is kept for you, and this page shows the details live.</p></div></div>
+<p style="color:var(--mut);font-size:.9rem;margin-top:1.6rem">Parties over 12, or a party tray? Choose that option and tell us what you need.</p></aside>
+<div class="card glass" id="card"></div></div></section>
+<style>
+.rg{display:grid;grid-template-columns:.85fr 1.15fr;gap:3rem;align-items:start}@media(max-width:900px){.rg{grid-template-columns:1fr}}
+.info{position:sticky;top:110px}.hw{display:flex;gap:1rem;margin:1.2rem 0}.hw b{flex:0 0 48px;height:48px;border-radius:50%;display:grid;place-items:center;font:800 1.5rem var(--fh);background:linear-gradient(135deg,var(--r6),var(--g6));box-shadow:0 0 24px #22c55e55}
+.hw h3{font-size:1.5rem}.hw p{color:var(--mut)}
+.card{padding:clamp(1.4rem,3vw,2.4rem)}.pb{display:flex;align-items:center;margin-bottom:2rem}
+.pb i{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:600 .85rem var(--fb);border:2px solid #4ade8044;font-style:normal;transition:.4s;flex:none}.pb i.on{background:var(--g6);border-color:var(--g4);box-shadow:0 0 18px #22c55e88}.pb i.done{background:var(--r6);border-color:var(--r5)}
+.pb s{flex:1;height:3px;background:#4ade8022;position:relative;margin:0 4px}.pb s:after{content:"";position:absolute;inset:0;width:0;background:linear-gradient(90deg,var(--r5),var(--g4));transition:width .6s}.pb s.on:after{width:100%}
+.card h3.q{font-size:2.2rem;margin-bottom:1.2rem}
+.bc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem}
+.bo{border:2px solid #4ade8033;border-radius:20px;overflow:hidden;background:#ffffff08;text-align:left;padding:0;transition:.3s}.bo img{width:100%;height:100px;object-fit:cover;background:var(--bk3)}.bo div{padding:.8rem 1rem}.bo b{font:800 1.3rem var(--fh);display:block}.bo small{display:block}
+.bo:hover,.bo.on{border-color:var(--r5);box-shadow:0 0 30px #ef444455;transform:translateY(-4px)}.bo.on{background:#7f1d1d44}
+.dates,.slots{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}.dates .chip{padding:.55rem 1rem}
+.slots button{background:#ffffff0a;border:1px solid #4ade8033;border-radius:12px;padding:.55rem .9rem;min-width:84px;transition:.25s}.slots button:hover:not(:disabled){border-color:var(--g4);background:#22c55e22}.slots button.on{background:var(--r6);border-color:var(--r5);box-shadow:0 0 20px #ef444477}.slots button:disabled{opacity:.25;cursor:not-allowed}
+.lb{display:block;color:var(--g4);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;margin:1.2rem 0 .5rem}
+.st{display:inline-flex;align-items:center;border:1px solid #4ade8044;border-radius:99px}.st button{width:48px;height:48px;border:0;background:none;font-size:1.5rem}.st b{min-width:3rem;text-align:center;font:800 1.8rem var(--fh)}
+.f input,.f textarea{width:100%;padding:.9rem 1.1rem;border-radius:14px;border:1px solid #4ade8044;background:#ffffff0a;color:var(--tx);font:inherit;margin-bottom:.8rem}.f input:focus,.f textarea:focus{outline:0;border-color:var(--r5);box-shadow:0 0 0 3px #ef444433}
+.sum{background:#14532d33;border:1px dashed var(--g5);border-radius:16px;padding:1rem 1.2rem;margin:.6rem 0 1rem;line-height:1.8}
+.nv{display:flex;justify-content:space-between;gap:1rem;margin-top:1.8rem}.err{color:var(--r4);min-height:1.4rem;margin-top:.6rem;font-size:.9rem}
+.pn{animation:pin .5s}@keyframes pin{from{opacity:0;transform:translateX(30px)}}
+.ok{text-align:center}.ok svg{width:120px;height:120px}.ok circle,.ok path{fill:none;stroke:var(--g4);stroke-width:4;stroke-linecap:round;stroke-dasharray:300;stroke-dashoffset:300;animation:draw 1.2s .2s forwards}.ok path{animation-delay:.9s}
+.code{font:800 2.6rem var(--fh);letter-spacing:.2em;color:var(--r4)}
+.tl{text-align:left;margin:1.6rem auto;max-width:360px}.tl div{display:flex;gap:1rem;padding:.6rem 0;color:var(--mut);position:relative}.tl i{width:22px;height:22px;border-radius:50%;border:2px solid #4ade8055;flex:none;margin-top:3px;transition:.5s}.tl .d{color:var(--tx)}.tl .d i{background:var(--g5);border-color:var(--g4);box-shadow:0 0 14px #22c55e}.tl .n i{border-color:var(--r5);animation:pulse 1.4s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px #ef444433}}
+</style></main><script src="js/data.js"></script><script src="js/main.js"></script><script>
+const $=s=>document.querySelector(s),H={apikey:LM.SB_KEY,Authorization:"Bearer "+LM.SB_KEY,"Content-Type":"application/json"},API=LM.SB_URL+"/rest/v1/reservations";
+const urlB=new URLSearchParams(location.search).get("b");
+const S={br:LM.BR.find(b=>b.n==urlB)?urlB:"",date:"",time:"",party:2,kind:"Dine in",occ:"",name:"",phone:"",note:""};let step=0,poll=null;
+const OCC=["No occasion","Birthday","Anniversary","Family","Business","Date night"];
+const days=[...Array(14)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()+i);const v=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");return{v,l:i==0?"Today":i==1?"Tomorrow":d.toLocaleDateString([], {weekday:"short",day:"numeric",month:"short"})}});
+const slots=[];for(let h=11;h<=21;h++){slots.push(String(h).padStart(2,"0")+":00");if(h<21||true)slots.push(String(h).padStart(2,"0")+":30")}
+const f12=t=>{const[h,m]=t.split(":");return(h%12||12)+":"+m+" "+(h>=12?"PM":"AM")};
+const when=()=>new Date(S.date+"T"+S.time);
+function bar(){return`<div class="pb">${[0,1,2,3].map(i=>`${i?`<s class="${step>=i?"on":""}"></s>`:""}<i class="${i<step?"done":i==step?"on":""}">${i<step?"✓":i+1}</i>`).join("")}</div>`}
+function panel(){
+ if(step==0)return`<h3 class="q">Which branch?</h3><div class="bc">${LM.BR.map(b=>{const o=LM.open(b);return`<button class="bo ${S.br==b.n?"on":""}" data-br="${b.n}"><img src="${b.i}" alt="" onerror="this.style.visibility='hidden'"><div><b>${b.n}</b><small style="color:${o[1]}">${o[0]}</small></div></button>`}).join("")}</div>`;
+ if(step==1){const now=Date.now();return`<h3 class="q">When?</h3><span class="lb">Day</span><div class="dates">${days.map(d=>`<button class="chip ${S.date==d.v?"on":""}" data-d="${d.v}">${d.l}</button>`).join("")}</div><span class="lb">Time</span><div class="slots">${slots.map(t=>{const past=S.date&&new Date(S.date+"T"+t).getTime()<now+36e5;return`<button data-t="${t}" class="${S.time==t?"on":""}" ${!S.date||past?"disabled":""}>${f12(t)}</button>`}).join("")}</div>${S.date?"":'<p style="color:var(--mut)">Pick a day first.</p>'}`}
+ if(step==2)return`<h3 class="q">Who's coming?</h3><span class="lb">Guests</span><div class="st"><button data-p="-1" aria-label="Fewer">−</button><b>${S.party}</b><button data-p="1" aria-label="More">+</button></div><span class="lb">Type</span><div class="dates">${["Dine in","Party tray"].map(k=>`<button class="chip ${S.kind==k?"on":""}" data-k="${k}">${k}</button>`).join("")}</div><span class="lb">Occasion</span><div class="dates">${OCC.map(o=>`<button class="chip ${S.occ==o?"on":""}" data-o="${o}">${o}</button>`).join("")}</div>`;
+ return`<h3 class="q">Last step</h3><div class="f"><input id="nm" placeholder="Your name" value="${S.name.replace(/"/g,"&quot;")}" autocomplete="name"><input id="ph" type="tel" placeholder="Phone number (we will call you)" value="${S.phone}" autocomplete="tel"><textarea id="nt" rows="3" placeholder="Anything we should know? (allergies, high chair, window seat…)">${S.note}</textarea></div><div class="sum"><b>${S.br}</b> · ${S.date&&when().toLocaleDateString([], {weekday:"long",day:"numeric",month:"long"})} at ${S.time&&f12(S.time)}<br>${S.party} guest${S.party>1?"s":""} · ${S.kind}${S.occ&&S.occ!="No occasion"?" · "+S.occ:""}</div>`}
+function draw(msg){$("#card").innerHTML=bar()+`<div class="pn">${panel()}</div><p class="err" id="err">${msg||""}</p><div class="nv">${step?'<button class="chip" id="bk">← Back</button>':"<span></span>"}<button class="btn ${step==3?"":"g"}" id="nx">${step==3?"Send my request":"Continue →"}</button></div>`}
+function err(m){$("#err").textContent=m;LM.sparkAt&&0}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-br],[data-d],[data-t],[data-p],[data-k],[data-o],#bk,#nx");if(!t||!$("#card").contains(t)||ok)return;
+ if(t.dataset.br){S.br=t.dataset.br;return draw()}if(t.dataset.d){S.date=t.dataset.d;S.time="";return draw()}if(t.dataset.t){S.time=t.dataset.t;return draw()}
+ if(t.dataset.p){S.party=Math.max(1,Math.min(30,S.party+ +t.dataset.p));return draw()}if(t.dataset.k){S.kind=t.dataset.k;return draw()}if(t.dataset.o){S.occ=t.dataset.o;return draw()}
+ if(t.id=="bk"){grab();step--;return draw()}
+ if(t.id=="nx"){grab();if(step==0&&!S.br)return err("Please choose a branch.");if(step==1&&(!S.date||!S.time))return err("Please choose a day and a time.");
+  if(step==3){if(S.name.trim().length<2)return err("Please enter your name.");if(S.phone.replace(/\D/g,"").length<9)return err("Please enter a phone number we can call.");if(when()<Date.now())return err("That time has passed.");return send()}
+  step++;draw()}});
+let ok=false;function grab(){const n=$("#nm");if(n){S.name=n.value;S.phone=$("#ph").value;S.note=$("#nt").value}}
+async function send(){const b=$("#nx");b.disabled=true;b.textContent="Sending…";
+ const body={name:S.name.trim(),phone:S.phone.trim(),branch:S.br,party:S.party,kind:S.kind,occasion:S.occ&&S.occ!="No occasion"?S.occ:null,note:S.note.trim()||null,requested_at:when().toISOString(),status:"pending"};
+ try{const r=await fetch(API,{method:"POST",headers:{...H,Prefer:"return=representation"},body:JSON.stringify(body)});if(!r.ok)throw 0;const [row]=await r.json();try{localStorage.lm_rsv=row.id}catch(e){}success(row)}
+ catch(e){b.disabled=false;b.textContent="Send my request";const wa=`https://wa.me/${LM.WA}?text=${encodeURIComponent(`Hi Lunu Mirisa! Table request\n${body.branch} · ${S.date} ${S.time} · ${body.party} guests · ${body.kind}\nName: ${body.name}\nPhone: ${body.phone}\n${S.note}`)}`;$("#err").innerHTML=`We couldn't reach the booking system. <a href="${wa}" target="_blank" rel="noopener" style="color:var(--g4);text-decoration:underline">Send this request on WhatsApp instead</a>.`}}
+const TL=(s)=>{const c=s=="confirmed"||s=="seated";return`<div class="d"><i></i><span>Request received</span></div><div class="${c?"d":"n"}"><i></i><span>${c?"We called you and confirmed":"We are calling you to confirm"}</span></div><div class="${c?"d":""}"><i></i><span>${c?"Your table is held":"Table and time assigned"}</span></div>`};
+function success(row){ok=true;let box=$("#card");const fmt=r=>{const c=r.status=="confirmed"&&r.table_name?`<h3 style="font-size:2rem;color:var(--g4);margin:.6rem 0">Confirmed! Table ${r.table_name} at ${new Date(r.confirmed_at||r.requested_at).toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"})}</h3>`:r.status=="declined"||r.status=="cancelled"?`<h3 style="font-size:1.8rem;color:var(--r4);margin:.6rem 0">We couldn't hold this one. Please call the branch or try another time.</h3>`:r.status=="seated"?`<h3 style="font-size:2rem;color:var(--g4)">Enjoy your meal!</h3>`:`<h3 style="font-size:1.8rem;margin:.6rem 0">Request sent. Keep this page open.</h3>`;return`<div class="ok"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52"/><path d="M36 62l16 16 32-34"/></svg>${fmt(r)}<div class="code">${String(r.id).slice(0,6).toUpperCase()}</div><div class="tl">${TL(r.status)}</div><p style="color:var(--mut)">${r.branch} · ${r.party} guest${r.party>1?"s":""} · ${new Date(r.requested_at).toLocaleString([], {weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}</p><p style="margin-top:1.4rem"><button class="chip" id="nw">Make another booking</button></p></div>`};
+ box.innerHTML=fmt(row);for(let i=0;i<6;i++)setTimeout(()=>LM.sparkAt(innerWidth*Math.random(),innerHeight*.3+Math.random()*200,14),i*220);
+ clearInterval(poll);poll=setInterval(async()=>{try{const r=await fetch(API+"?id=eq."+row.id+"&select=*",{headers:H,cache:"no-store"});const [n]=await r.json();if(n){const was=box.dataset.s;box.dataset.s=n.status+n.table_name+n.confirmed_at;if(was&&was!=box.dataset.s){box.innerHTML=fmt(n);LM.sparkAt(innerWidth/2,300,24);LMtoast("Your reservation was updated")}else if(!was){box.dataset.s=box.dataset.s}if(n.status!="pending"&&n.status!="confirmed")clearInterval(poll)}}catch(e){}},6000);
+ box.onclick=e=>{if(e.target.id=="nw"){clearInterval(poll);try{localStorage.removeItem("lm_rsv")}catch(x){}ok=false;step=0;S.time="";box.dataset.s="";draw()}}}
+(async()=>{let id="";try{id=localStorage.lm_rsv}catch(e){}if(id){try{const r=await fetch(API+"?id=eq."+id+"&select=*",{headers:H});const [n]=await r.json();if(n&&new Date(n.requested_at)>Date.now()-72e5&&!["cancelled","noshow"].includes(n.status)){return success(n)}}catch(e){}}draw()})();
+</script></body></html>

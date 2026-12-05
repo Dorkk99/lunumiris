@@ -1,16 +1,10 @@
-LUNU MIRISA – demo website (by Shinen)
-Open index.html in a browser. No build step. Needs internet only for Google Fonts.
+LUNU MIRISA WEBSITE (by Shinen)
+Pages: index.html, menu.html, reservations.html, branches.html, about.html. No build step.
+Host on GitHub Pages: upload everything in this folder. Open index.html locally to preview.
 
-Edit these in the <script> near the bottom of index.html:
-  WA    – the restaurant's real WhatsApp number (94XXXXXXXXX)
-  BR    – branch addresses, phones, opening hours (Karapitiya has none yet)
-  MENU  – dishes, REAL prices and spice level (current prices are samples)
-Food photos are hotlinked from lunumirisa.lk for this demo; swap in real photography (put files in assets/ and update the img src values) before launch.
-Host free on Netlify / Vercel / GitHub Pages: drag the folder in.
+EDIT js/data.js: WA (real WhatsApp number), branches (addresses, phones, hours), MENU (real prices, spice level).
+Prices in the file are SAMPLES. Photos are loaded from lunumirisa.lk for the demo; swap in real photos before launch.
+Optional: save an AI/real photo as assets/kitchen.jpg and it appears behind the big band on the home page.
 
-AI-GENERATED PHOTOS (made with Canva in the chat)
-Save the three generated images into the assets/ folder with these exact names and the site picks them up automatically:
-  assets/spread.jpg   – rice & curry spread (behind the spice picker)
-  assets/spices.jpg   – spice flat-lay (behind "From mortar to plate")
-  assets/kitchen.jpg  – village kitchen at dusk (the big "Authenticity in every bite" band)
-If a file is missing the site falls back to the restaurant's own photos.
+RESERVATIONS: the form saves to the same Supabase project as the manager (SB_URL / SB_KEY in js/data.js).
+Run supabase-reservations.sql (in the manager zip) once, then bookings show up in the manager under New order > Reservations.

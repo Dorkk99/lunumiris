@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Menu | Lunu Mirisa</title><meta name="description" content="Browse the Lunu Mirisa menu as a flipbook or a photo grid, and order on WhatsApp.">
+<meta property="og:title" content="Menu | Lunu Mirisa"><meta property="og:image" content="assets/logo.webp"><link rel="icon" href="assets/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@500;700;800&family=Noto+Sans+Sinhala:wght@400;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body data-page="menu"><main>
+
+<section class="ph"><div class="aur"><i></i><i></i><i></i></div><div class="wrap" style="position:relative;z-index:2"><span class="eyebrow">Menu</span><h1 class="split">Pick your <span class="grad">fire.</span></h1><p>Flip the book or browse the grid. Tap + to build an order and send it on WhatsApp. Prices are samples for this demo.</p></div></section>
+<section style="padding-top:0"><div class="wrap">
+<div class="tools"><div id="cats" style="display:flex;gap:.6rem;flex-wrap:wrap"></div><input id="q" type="search" placeholder="Search: sambola, curry, mallum…" aria-label="Search the menu"><button class="chip" id="vw">Book view</button></div>
+<div id="gv" class="grid"></div>
+<div id="bv" style="display:none"><div class="stage"><div class="book" id="book"></div></div><div class="fn"><button class="chip" id="prev">← Back</button><button class="chip" id="next">Next →</button></div><p style="text-align:center;color:var(--mut);margin-top:1rem;font-size:.9rem">Click a page edge or use the arrow keys to flip.</p></div>
+</div></section>
+<style>
+.tools{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:2rem;position:sticky;top:70px;z-index:20;background:#030604dd;backdrop-filter:blur(10px);padding:.8rem 0}
+.tools input{flex:1;min-width:200px;padding:.75rem 1.2rem;border-radius:999px;border:1px solid #4ade8040;background:#ffffff0d;color:var(--tx);font:inherit}
+.dc{display:grid;grid-template-columns:96px 1fr;gap:1rem;padding:1rem;align-items:center;border-radius:22px}
+.dc img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:2px solid var(--r5);background:var(--bk3)}
+.dc h3{font-size:1.5rem}.dc .m{display:flex;justify-content:space-between;align-items:center;margin-top:.4rem;color:var(--g4);font-weight:600}
+.dc .add{border:0;background:var(--r6);color:#fff;border-radius:99px;padding:.3rem 1rem;box-shadow:0 0 18px #ef444477}
+.stage{perspective:2400px;display:flex;justify-content:center;padding:1rem 0}.fn{display:flex;gap:1rem;justify-content:center;margin-top:1.4rem}
+.book{container-type:inline-size;position:relative;width:min(94vw,1000px);aspect-ratio:1.5;transform:translateX(-25%);transition:transform .8s}.book.open{transform:none}.book.end{transform:translateX(25%)}
+.leaf{position:absolute;inset:0 0 0 50%;transform-origin:left;transform-style:preserve-3d;transition:transform 1.1s cubic-bezier(.5,.1,.2,1);cursor:pointer}.leaf.f{transform:rotateY(-180deg)}
+.pg{position:absolute;inset:0;backface-visibility:hidden;background:linear-gradient(135deg,#d8f1d2,#bfe4b8);color:#0b2a14;padding:3.2cqw 3.4cqw;font-size:1.5cqw;overflow:hidden;box-shadow:inset 18px 0 28px -18px #0007,0 26px 60px #000c;border-radius:0 14px 14px 0}
+.pg.b{transform:rotateY(180deg);border-radius:14px 0 0 14px;box-shadow:inset -18px 0 28px -18px #0007}
+.pg.cv{background:radial-gradient(circle at 50% 35%,#14532d,#030604);color:#fff;display:grid;place-items:center;text-align:center;border:3px solid var(--g5);border-radius:0 14px 14px 0}.pg.cv.b{border-radius:14px 0 0 14px}.pg.cv img{width:56%;margin:auto;border-radius:50%;filter:drop-shadow(0 0 20px #ef4444)}
+.pg h3{font-size:3.4cqw;color:#14532d;border-bottom:2px solid #14532d33;margin-bottom:.4cqw}.pg.cv h3{color:#fff;border:0}
+.it{display:grid;grid-template-columns:auto 1fr auto auto;align-items:center;gap:0 1.4cqw;padding:1.2cqw 0;border-bottom:1px dotted #14532d55;font-size:2.1cqw;line-height:1.25}
+.it b{grid-column:2;font-weight:600}.it small{grid-column:2;grid-row:2;font-size:2cqw}.it>span{grid-column:3;grid-row:1/3;font-weight:600;white-space:nowrap}
+.it .add{grid-column:4;grid-row:1/3;background:#14532d;color:#fff;border:0;border-radius:99px;padding:.15em .8em;font-size:2.2cqw}
+.th{width:6.4cqw;height:6.4cqw;border-radius:50%;object-fit:cover;grid-column:1;grid-row:1/3;border:2px solid #14532d44}
+.pg p{font-size:1.7cqw}
+</style></main><script src="js/data.js"></script><script src="js/main.js"></script><script>
+const C=["All",...Object.keys(LM.MENU)];let cat="All",qv="",book=false;
+const $=s=>document.querySelector(s);
+$("#cats").innerHTML=C.map(c=>`<button class="chip ${c=="All"?"on":""}" data-c="${c}">${c}</button>`).join("");
+const th=d=>d.i?`<img class="th" loading="lazy" src="${d.i}" alt="" onerror="this.remove()">`:"";
+function grid(){const L=LM.FLAT.filter(d=>(cat=="All"||d.c==cat)&&d.n.toLowerCase().includes(qv));$("#gv").innerHTML=L.map(d=>`<div class="dc glass tilt rv in"><i class="gl"></i><img loading="lazy" src="${d.i}" alt="${d.n}" onerror="this.style.visibility='hidden'"><div><h3>${d.n}</h3><div>${LM.hot(d.s)}</div><div class="m"><span>Rs. ${d.p.toLocaleString()}</span><button class="add" data-add="${d.n}">+ Add</button></div></div></div>`).join("")||"<p style='color:var(--mut)'>No dish found. Try “curry” or “sambola”.</p>"}
+document.addEventListener("click",e=>{const c=e.target.closest("[data-c]");if(!c)return;cat=c.dataset.c;document.querySelectorAll("#cats .chip").forEach(x=>x.classList.toggle("on",x==c));grid()});
+$("#q").oninput=e=>{qv=e.target.value.toLowerCase();if(book&&qv)tog();grid()};
+const row=d=>`<div class="it">${th(d)}<b>${d.n}</b><small>${LM.hot(d.s)}</small><span>Rs. ${d.p.toLocaleString()}</span><button class="add" data-add="${d.n}" aria-label="Add ${d.n}">+</button></div>`;
+const P=[`<div class="pg cv"><div><img src="assets/logo.webp" alt=""><h3 style="margin-top:1rem">Menu</h3></div></div>`,`<div class="pg b"><h3>Our story</h3><p>Village food is an experience that brings people together. Every plate uses local spices, old family recipes and a lot of patience.</p><p style="margin-top:1cqw">Spice level: 1 to 5 chilis.</p></div>`];
+Object.keys(LM.MENU).forEach(c=>{const L=LM.FLAT.filter(d=>d.c==c);for(let i=0;i<L.length;i+=5)P.push(`<div class="pg${P.length%2?' b':''}"><h3>${c}${i?", continued":""}</h3>${L.slice(i,i+5).map(row).join("")}</div>`)});
+if(P.length%2==0)P.push(`<div class="pg b"><h3>Build your plate</h3><p>Pick rice, two curries, a mallum and a sambola. Tap + on each, then send the order on WhatsApp.</p></div>`);
+P.push(`<div class="pg cv b"><div><h3>ස්තූතියි</h3><p>Thank you. Come hungry.</p></div></div>`);
+const L=[];for(let i=0;i<P.length;i+=2){const l=document.createElement("div");l.className="leaf";l.style.zIndex=P.length-i;l.innerHTML=P[i].replace('pg b','pg')+P[i+1].replace('class="pg ','class="pg b ').replace('pg b b','pg b');l.onclick=e=>{if(e.target.closest("button"))return;go(L.indexOf(l)==cur?1:-1)};L.push(l);$("#book").append(l)}
+let cur=0;function go(d){const n=cur+d;if(n<0||n>L.length)return;if(d>0){L[cur].classList.add("f");L[cur].style.zIndex=cur+1}else{L[n].classList.remove("f");L[n].style.zIndex=P.length-n*2}cur=n;$("#book").className="book"+(cur>0&&cur<L.length?" open":cur==L.length?" end":"")}
+$("#next").onclick=()=>go(1);$("#prev").onclick=()=>go(-1);addEventListener("keydown",e=>{if(!book)return;if(e.key=="ArrowRight")go(1);if(e.key=="ArrowLeft")go(-1)});
+function tog(){book=!book;$("#bv").style.display=book?"block":"none";$("#gv").style.display=book?"none":"grid";$("#vw").textContent=book?"Grid view":"Book view"}
+$("#vw").onclick=tog;grid();if(innerWidth<760)$("#vw").style.display="none";
+</script></body></html>
