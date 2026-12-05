@@ -1,75 +1,947 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Reserve a table | Lunu Mirisa</title><meta name="description" content="Reserve a table or a party tray at Lunu Mirisa. We call you to confirm your table and time.">
-<meta property="og:title" content="Reserve a table | Lunu Mirisa"><meta property="og:image" content="assets/logo.webp"><link rel="icon" href="assets/logo.webp">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@500;700;800&family=Noto+Sans+Sinhala:wght@400;600&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css"></head><body data-page="reserve"><main>
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="download_date" content="2026-12-05T07:41:56.648Z"/>
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+	<title>Contact – lunumirisa.lk</title>
+<meta name="robots" content="max-image-preview:large">
+<link rel="dns-prefetch" href="https://cdn-reach.hostinger.com/">
+<link rel="alternate" type="application/rss+xml" title="lunumirisa.lk » Feed" href="https://lunumirisa.lk/feed/">
+<link rel="alternate" type="application/rss+xml" title="lunumirisa.lk » Comments Feed" href="https://lunumirisa.lk/comments/feed/">
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://lunumirisa.lk/wp-json/oembed/1.0/embed">
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://lunumirisa.lk/wp-json/oembed/1.0/embed">
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+ 
+<style id="wp-emoji-styles-inline-css">
 
-<section class="ph" style="padding-bottom:2rem"><div class="aur"><i></i><i></i><i></i></div><div class="wrap" style="position:relative;z-index:2"><span class="eyebrow">Reservations</span><h1 class="split">Save your <span class="grad">spot.</span></h1></div></section>
-<section style="padding-top:1rem"><div class="wrap rg">
-<aside class="info"><h2 style="font-size:2.4rem;margin-bottom:1rem">How it works</h2>
-<div class="hw"><b>1</b><div><h3>Send your request</h3><p>Pick a branch, a day and a time. It takes about 30 seconds.</p></div></div>
-<div class="hw"><b>2</b><div><h3>We call you</h3><p>Our team phones you to confirm, and to choose your table and exact time.</p></div></div>
-<div class="hw"><b>3</b><div><h3>Your table is held</h3><p>Once confirmed, the table is kept for you, and this page shows the details live.</p></div></div>
-<p style="color:var(--mut);font-size:.9rem;margin-top:1.6rem">Parties over 12, or a party tray? Choose that option and tell us what you need.</p></aside>
-<div class="card glass" id="card"></div></div></section>
-<style>
-.rg{display:grid;grid-template-columns:.85fr 1.15fr;gap:3rem;align-items:start}@media(max-width:900px){.rg{grid-template-columns:1fr}}
-.info{position:sticky;top:110px}.hw{display:flex;gap:1rem;margin:1.2rem 0}.hw b{flex:0 0 48px;height:48px;border-radius:50%;display:grid;place-items:center;font:800 1.5rem var(--fh);background:linear-gradient(135deg,var(--r6),var(--g6));box-shadow:0 0 24px #22c55e55}
-.hw h3{font-size:1.5rem}.hw p{color:var(--mut)}
-.card{padding:clamp(1.4rem,3vw,2.4rem)}.pb{display:flex;align-items:center;margin-bottom:2rem}
-.pb i{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:600 .85rem var(--fb);border:2px solid #4ade8044;font-style:normal;transition:.4s;flex:none}.pb i.on{background:var(--g6);border-color:var(--g4);box-shadow:0 0 18px #22c55e88}.pb i.done{background:var(--r6);border-color:var(--r5)}
-.pb s{flex:1;height:3px;background:#4ade8022;position:relative;margin:0 4px}.pb s:after{content:"";position:absolute;inset:0;width:0;background:linear-gradient(90deg,var(--r5),var(--g4));transition:width .6s}.pb s.on:after{width:100%}
-.card h3.q{font-size:2.2rem;margin-bottom:1.2rem}
-.bc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem}
-.bo{border:2px solid #4ade8033;border-radius:20px;overflow:hidden;background:#ffffff08;text-align:left;padding:0;transition:.3s}.bo img{width:100%;height:100px;object-fit:cover;background:var(--bk3)}.bo div{padding:.8rem 1rem}.bo b{font:800 1.3rem var(--fh);display:block}.bo small{display:block}
-.bo:hover,.bo.on{border-color:var(--r5);box-shadow:0 0 30px #ef444455;transform:translateY(-4px)}.bo.on{background:#7f1d1d44}
-.dates,.slots{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}.dates .chip{padding:.55rem 1rem}
-.slots button{background:#ffffff0a;border:1px solid #4ade8033;border-radius:12px;padding:.55rem .9rem;min-width:84px;transition:.25s}.slots button:hover:not(:disabled){border-color:var(--g4);background:#22c55e22}.slots button.on{background:var(--r6);border-color:var(--r5);box-shadow:0 0 20px #ef444477}.slots button:disabled{opacity:.25;cursor:not-allowed}
-.lb{display:block;color:var(--g4);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;margin:1.2rem 0 .5rem}
-.st{display:inline-flex;align-items:center;border:1px solid #4ade8044;border-radius:99px}.st button{width:48px;height:48px;border:0;background:none;font-size:1.5rem}.st b{min-width:3rem;text-align:center;font:800 1.8rem var(--fh)}
-.f input,.f textarea{width:100%;padding:.9rem 1.1rem;border-radius:14px;border:1px solid #4ade8044;background:#ffffff0a;color:var(--tx);font:inherit;margin-bottom:.8rem}.f input:focus,.f textarea:focus{outline:0;border-color:var(--r5);box-shadow:0 0 0 3px #ef444433}
-.sum{background:#14532d33;border:1px dashed var(--g5);border-radius:16px;padding:1rem 1.2rem;margin:.6rem 0 1rem;line-height:1.8}
-.nv{display:flex;justify-content:space-between;gap:1rem;margin-top:1.8rem}.err{color:var(--r4);min-height:1.4rem;margin-top:.6rem;font-size:.9rem}
-.pn{animation:pin .5s}@keyframes pin{from{opacity:0;transform:translateX(30px)}}
-.ok{text-align:center}.ok svg{width:120px;height:120px}.ok circle,.ok path{fill:none;stroke:var(--g4);stroke-width:4;stroke-linecap:round;stroke-dasharray:300;stroke-dashoffset:300;animation:draw 1.2s .2s forwards}.ok path{animation-delay:.9s}
-.code{font:800 2.6rem var(--fh);letter-spacing:.2em;color:var(--r4)}
-.tl{text-align:left;margin:1.6rem auto;max-width:360px}.tl div{display:flex;gap:1rem;padding:.6rem 0;color:var(--mut);position:relative}.tl i{width:22px;height:22px;border-radius:50%;border:2px solid #4ade8055;flex:none;margin-top:3px;transition:.5s}.tl .d{color:var(--tx)}.tl .d i{background:var(--g5);border-color:var(--g4);box-shadow:0 0 14px #22c55e}.tl .n i{border-color:var(--r5);animation:pulse 1.4s infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 8px #ef444433}}
-</style></main><script src="js/data.js"></script><script src="js/main.js"></script><script>
-const $=s=>document.querySelector(s),H={apikey:LM.SB_KEY,"Content-Type":"application/json"},API=LM.SB_URL+"/rest/v1/reservations";
-const urlB=new URLSearchParams(location.search).get("b");
-const S={br:LM.BR.find(b=>b.n==urlB)?urlB:"",date:"",time:"",party:2,kind:"Dine in",occ:"",name:"",phone:"",note:""};let step=0,poll=null;
-const OCC=["No occasion","Birthday","Anniversary","Family","Business","Date night"];
-const days=[...Array(14)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()+i);const v=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");return{v,l:i==0?"Today":i==1?"Tomorrow":d.toLocaleDateString([], {weekday:"short",day:"numeric",month:"short"})}});
-const slots=[];for(let h=11;h<=21;h++){slots.push(String(h).padStart(2,"0")+":00");if(h<21||true)slots.push(String(h).padStart(2,"0")+":30")}
-const f12=t=>{const[h,m]=t.split(":");return(h%12||12)+":"+m+" "+(h>=12?"PM":"AM")};
-const when=()=>new Date(S.date+"T"+S.time);
-function bar(){return`<div class="pb">${[0,1,2,3].map(i=>`${i?`<s class="${step>=i?"on":""}"></s>`:""}<i class="${i<step?"done":i==step?"on":""}">${i<step?"✓":i+1}</i>`).join("")}</div>`}
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="esf-fb-halfwidth-style-inline-css">
+.wp-block-create-block-easy-social-feed-facebook-carousel{background-color:#21759b;color:#fff;padding:2px}
+
+/*# sourceURL=https://lunumirisa.lk/wp-content/plugins/easy-facebook-likebox/facebook/includes/blocks/build/halfwidth/style-index.css */
+</style>
+<style id="esf-fb-fullwidth-style-inline-css">
+.wp-block-create-block-easy-social-feed-facebook-carousel{background-color:#21759b;color:#fff;padding:2px}
+
+/*# sourceURL=https://lunumirisa.lk/wp-content/plugins/easy-facebook-likebox/facebook/includes/blocks/build/fullwidth/style-index.css */
+</style>
+<style id="esf-fb-thumbnail-style-inline-css">
+.wp-block-create-block-easy-social-feed-facebook-carousel{background-color:#21759b;color:#fff;padding:2px}
+
+/*# sourceURL=https://lunumirisa.lk/wp-content/plugins/easy-facebook-likebox/facebook/includes/blocks/build/thumbnail/style-index.css */
+</style>
+<link rel="stylesheet" id="hostinger-reach-subscription-block-css" href="wp-content/plugins/hostinger-reach/frontend/dist/blocks/subscription.ver_1790869966.css" media="all">
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:root { --wp--style--global--content-size: 800px;--wp--style--global--wide-size: 1200px; }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: 24px; margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: 24px; }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 24px;}:root :where(.is-layout-grid){gap: 24px;}.is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}.is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:root :where(.wp-block-icon svg){width: 24px;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+<link rel="stylesheet" id="hello-elementor-css" href="wp-content/themes/hello-elementor/assets/css/reset.ver_3.5.1.css" media="all">
+<link rel="stylesheet" id="hello-elementor-theme-style-css" href="wp-content/themes/hello-elementor/assets/css/theme.ver_3.5.1.css" media="all">
+<link rel="stylesheet" id="hello-elementor-header-footer-css" href="wp-content/themes/hello-elementor/assets/css/header-footer.ver_3.5.1.css" media="all">
+<link rel="stylesheet" id="elementor-frontend-css" href="wp-content/plugins/elementor/assets/css/frontend.min.ver_4.4.1.css" media="all">
+<style id="elementor-frontend-inline-css">
+.e-heading-base a, .e-paragraph-base a { all: unset; cursor: pointer; }.elementor :where(.e-svg-base) { width: var(--e-svg-width, 65px); height: var(--e-svg-height, 65px); }form[data-element_type="e-form"].form-state-success [data-element_type="e-form-success-message"],form[data-element_type="e-form"].form-state-error [data-element_type="e-form-error-message"]{ display: block; }.elementor-edit-mode [data-element_type="e-form-success-message"]:is(.elementor-element-editable, :has(.elementor-element-editable), :has(> .elementor-empty-view)),.elementor-edit-mode [data-element_type="e-form-error-message"]:is(.elementor-element-editable, :has(.elementor-element-editable), :has(> .elementor-empty-view)){ display: block; }.e-background-video { position: relative; overflow: hidden; }.e-background-video__media { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; z-index: 0; }.e-background-video__content { position: relative; z-index: 1; flex: 1 1 auto; }.elementor-edit-mode .e-background-video__content.e-atomic-element:has(> .elementor-empty-view) { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; }.elementor-edit-mode .e-background-video__content.e-atomic-element:has(> .elementor-empty-view) > .elementor-empty-view.elementor-empty-view { position: relative; flex: 1 1 auto; min-height: 120px; height: auto; width: 100%; }.elementor-edit-mode .e-background-video__content.e-atomic-element:has(> .elementor-empty-view) > .elementor-empty-view > .elementor-first-add { position: absolute; inset: 0; width: 100%; height: 100%; }.e-background-video__controls { z-index: 2; }.e-background-video__play, .e-background-video__pause { appearance: none; -webkit-appearance: none; }.e-background-video.e-background-video--playing .e-background-video__play { display: none; }.e-background-video.e-background-video--paused .e-background-video__pause { display: none; }.e-background-video:not(.e-background-video--playing):not(.e-background-video--paused) .e-background-video__controls,.e-background-video:not(.e-background-video--playing):not(.e-background-video--paused) .e-background-video__play,.e-background-video:not(.e-background-video--playing):not(.e-background-video--paused) .e-background-video__pause { display: none; }.e-accordion-item-header-base { list-style: none; }.e-accordion-item-header-base::-webkit-details-marker { display: none; }.e-accordion-item-base { interpolate-size: allow-keywords; }.e-accordion-item-base::details-content {block-size: 0; overflow: hidden;transition: block-size .3s ease, content-visibility .3s ease allow-discrete;}.e-accordion-item-base[open]::details-content { block-size: auto; }.e-accordion-item-icon-base, .e-accordion-item-icon-open-base { --e-svg-width: auto; --e-svg-height: 100%; }:where(.e-accordion-item-icon-base, .e-accordion-item-icon-open-base) .e-svg-base { max-width: 100%; }.e-accordion-item-icon-base.e-accordion-item-icon-base .e-svg-base svg, .e-accordion-item-icon-open-base.e-accordion-item-icon-open-base .e-svg-base svg { width: auto !important; }.e-accordion-item-icon-base svg, .e-accordion-item-icon-open-base svg { transition: transform .3s ease; }.e-accordion-item-base:not([open]) > summary :is(.e-accordion-item-icon-base, .e-accordion-item-icon-open-base) svg { transform: rotate(var(--e-accordion-icon-rotation-closed)); }.e-accordion-item-base[open] > summary :is(.e-accordion-item-icon-base, .e-accordion-item-icon-open-base) svg { transform: rotate(var(--e-accordion-icon-rotation, 180deg)); }.e-accordion-item-header-base.e-accordion-item-header-base:has(> .e-accordion-item-icon-open-base) { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; }.e-accordion-item-header-base:has(> .e-accordion-item-icon-open-base) > .e-accordion-item-title-base { grid-column: 1; grid-row: 1; }.e-accordion-item-header-base:has(> .e-accordion-item-icon-open-base) > :is(.e-accordion-item-icon-base, .e-accordion-item-icon-open-base) { grid-column: 2; grid-row: 1; }.e-accordion-item-base .e-accordion-item-icon-open-base.e-accordion-item-icon-open-base { visibility: hidden; }.e-accordion-item-base[open] > summary .e-accordion-item-icon-open-base { visibility: visible; }.e-accordion-item-base[open] > summary:has(.e-accordion-item-icon-open-base) .e-accordion-item-icon-base { visibility: hidden; }.e-list-item-marker-base { --e-svg-width: 0.6em; --e-svg-height: 0.6em; }:where(.e-list-item-marker-base) .e-svg-base { flex-shrink: 0; }.e-list-item-marker-base .e-svg-base svg { display: block; }
+/*# sourceURL=elementor-frontend-inline-css */
+</style>
+<link rel="stylesheet" id="elementor-post-5-css" href="wp-content/uploads/elementor/css/post-5.ver_1795698157.css" media="all">
+<link rel="stylesheet" id="elementor-post-13-css" href="wp-content/uploads/elementor/css/post-13.ver_1795742529.css" media="all">
+<link rel="stylesheet" id="base-desktop-css" href="wp-content/uploads/elementor/css/base-desktop.ver_6b082dedc5b6e.css" media="all">
+<link rel="stylesheet" id="base-mobile-css" href="wp-content/uploads/elementor/css/base-mobile.ver_6b082dedc5b6e.css" media="(max-width:767px)">
+<link rel="stylesheet" id="elementor-gf-roboto-css" href="../_external/fonts.googleapis.com/css.family_Roboto_100_100italic_200_200italic_300_300italic_400_400italic_500_500italic_600_600italic_700_700italic_800_800italic_900_900italic_display_swap.css" media="all">
+<link rel="stylesheet" id="elementor-gf-robotoslab-css" href="../_external/fonts.googleapis.com/css.family_Roboto_Slab_100_100italic_200_200italic_300_300italic_400_400italic_500_500italic_600_600italic_700_700italic_800_800italic_900_900italic_display_swap.css" media="all">
+<script id="jquery-core-js" src="wp-includes/js/jquery/jquery.min.ver_3.7.1.js"></script>
+<script id="jquery-migrate-js" src="wp-includes/js/jquery/jquery-migrate.min.ver_3.4.1.js"></script>
+<link rel="https://api.w.org/" href="https://lunumirisa.lk/wp-json/"><link rel="alternate" title="JSON" type="application/json" href="https://lunumirisa.lk/wp-json/wp/v2/pages/13"><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://lunumirisa.lk/xmlrpc.php">
+<meta name="generator" content="WordPress 7.1.5">
+<link rel="canonical" href="contact/index.html">
+<link rel="shortlink" href="index.html">
+
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lunu Mirisa - Premium Green Header (Sharp Edges)</title>
+
+    <!-- Favicon Links using the provided exact URL -->
+    <link rel="icon" type="image/png" href="https://lunumirisa.lk/wp-content/uploads/2026/07/08412e34-3240-4dc8-babf-ba1320a09d0a-1.png" onerror="this.href='https://placehold.co/64x64/2b8a3e/ffffff?text=LM'">
+    <link rel="shortcut icon" type="image/png" href="wp-content/uploads/2026/07/08412e34-3240-4dc8-babf-ba1320a09d0a-1.png">
+    <link rel="apple-touch-icon" href="https://lunumirisa.lk/wp-content/uploads/2026/07/08412e34-3240-4dc8-babf-ba1320a09d0a-1.png">
+
+    <!-- Fonts -->
+    <link href="../_external/fonts.googleapis.com/css2.family_Abhaya_Libre_wght_600_800_family_Poppins_wght_300_400_500_600_700_display_swap.css" rel="stylesheet">
+
+    <style>
+        :root {
+            /* Premium Green Vibe Color Palette */
+            --primary-red: #c1272d;
+            --dark-red: #9e1c21;
+            --primary-green: #2b8a3e;
+            --dark-green: #0a1f10;
+            --light-green: #4ade80;
+            --text-light: #ffffff;
+            --text-dim: rgba(255, 255, 255, 0.85);
+            --border-glow: rgba(74, 222, 128, 0.2);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            border-radius: 0 !important; /* Forces completely sharp edges across the board */
+        }
+
+        body {
+            background-color: #f0fdf4;
+            min-height: 100vh;
+        }
+
+        /* --- Header Base --- */
+        header {
+            background-color: rgba(10, 31, 16, 0.98);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .header-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 72px; /* 96px සිට 72px දක්වා අඩු කර ඇත */
+        }
+
+        /* --- Logo Section --- */
+        .logo-link {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .logo-img {
+            height: 46px; /* Header එකට ගැලපෙන ලෙස 64px සිට 46px දක්වා අඩු කර ඇත */
+            width: auto;
+            max-width: 160px;
+            object-fit: contain;
+            border: none;
+            padding: 0;
+            box-shadow: none;
+            filter: none;
+            transform: none;
+            transition: none;
+        }
+
+        /* Logo Name Text/Image Styling */
+        .logo-title {
+            color: var(--text-light);
+            font-family: 'Abhaya Libre', serif;
+            font-size: 1.55rem; /* 1.8rem සිට 1.55rem දක්වා අඩු කර ඇත */
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            transition: all 0.4s ease;
+        }
+
+        .logo-link:hover .logo-title {
+            color: var(--light-green);
+        }
+
+        /* --- Desktop Navigation --- */
+        .desktop-nav {
+            display: flex;
+            gap: 35px;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--text-dim);
+            font-weight: 500;
+            font-size: 0.98rem;
+            position: relative;
+            padding-bottom: 4px;
+            transition: color 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .nav-link:hover {
+            color: var(--text-light);
+        }
+
+        /* Creative Hover Underline */
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary-red);
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* --- Call to Action Button --- */
+        .cta-button {
+            display: inline-block;
+            background-color: var(--primary-red);
+            color: var(--text-light);
+            padding: 9px 24px; /* Button එකේ උසද ඊට ගැලපෙන ලෙස අඩු කර ඇත */
+            font-size: 0.92rem;
+            text-decoration: none;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.4s ease;
+            box-shadow: 0 5px 15px rgba(193, 39, 45, 0.3);
+            border: 1px solid var(--primary-red);
+        }
+
+        .cta-button:hover {
+            background-color: transparent;
+            color: var(--text-light);
+            border-color: var(--text-light);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            transform: translateY(-2px);
+        }
+
+        .desktop-cta {
+            display: block;
+        }
+
+        /* --- Mobile Menu Button --- */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--light-green);
+            cursor: pointer;
+            padding: 6px;
+            transition: all 0.3s ease;
+        }
+
+        .mobile-menu-btn:hover {
+            background-color: rgba(74, 222, 128, 0.1);
+        }
+
+        .mobile-menu-btn svg {
+            width: 28px;
+            height: 28px;
+        }
+
+        /* --- Mobile Menu Dropdown --- */
+        .mobile-menu {
+            display: none;
+            background-color: var(--dark-green);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5);
+            position: absolute;
+            width: 100%;
+            left: 0;
+            top: 72px; /* Header height එකට සමාන වන ලෙස 72px කර ඇත */
+            transform-origin: top;
+            transform: scaleY(0);
+            opacity: 0;
+            visibility: hidden;
+            transition: 
+                transform 0.4s cubic-bezier(0.25, 1, 0.5, 1),
+                opacity 0.3s ease,
+                visibility 0.4s;
+        }
+
+        .mobile-menu.active {
+            transform: scaleY(1);
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .mobile-nav-links {
+            padding: 20px 20px 30px 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .mobile-nav-link {
+            text-decoration: none;
+            color: var(--text-dim);
+            font-weight: 500;
+            font-size: 1.05rem;
+            padding: 12px 20px;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-left: 3px solid transparent;
+        }
+
+        .mobile-nav-link:hover {
+            color: var(--text-light);
+            background-color: rgba(255, 255, 255, 0.05);
+            border-left-color: var(--primary-red);
+            padding-left: 25px;
+        }
+
+        .mobile-cta {
+            margin-top: 15px;
+            text-align: center;
+            display: block;
+            padding: 12px 24px;
+        }
+
+        /* --- Responsive Design --- */
+        @media (max-width: 900px) {
+            .desktop-nav,
+            .desktop-cta {
+                display: none;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .mobile-menu {
+                display: block;
+            }
+
+            .logo-img {
+                height: 40px;
+                width: auto;
+            }
+
+            .logo-title {
+                font-size: 1.35rem;
+            }
+        }
+    </style>
+<link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@600;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"></head>
+
+<body class="wp-singular page wp-theme-hello-elementor">
+
+    <header>
+        <div class="header-container">
+
+            <!-- Logo Brand Section -->
+            <div class="logo">
+                <a href="home.html" class="logo-link">
+                    <!-- Original logo, displayed without visual effects -->
+                    <img class="logo-img" src="wp-content/uploads/2026/07/08412e34-3240-4dc8-babf-ba1320a09d0a-1.png" alt="Lunu Mirisa Icon" onerror="this.src='https://placehold.co/100x100/2b8a3e/ffffff?text=LM'">
+                    <!-- Brand Name Text -->
+                    <span class="logo-title">Lunu Mirisa</span>
+                </a>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="desktop-nav">
+                <a href="home.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="menu.html" class="nav-link">Menu</a>
+                <a href="reservations.html" class="nav-link">Reserve</a>
+                <a href="." class="nav-link">Contact</a>
+            </nav>
+
+            <!-- Call to Action Button -->
+            <div class="desktop-cta">
+                <a href="reservations.html" class="cta-button" style="background:#2b8a3e;margin-right:10px">Reserve</a><a href="menu.html" class="cta-button">Order Now</a>
+            </div>
+
+            <!-- Mobile Menu Hamburger Button -->
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" type="button">
+                <!-- Hamburger Icon -->
+                <svg id="icon-open" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+
+                <!-- Close Icon -->
+                <svg id="icon-close" style="display: none;" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+                </svg>
+            </button>
+
+        </div>
+
+        <!-- Mobile Menu Dropdown Panel -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-nav-links">
+                <a href="home.html" class="mobile-nav-link">Home</a>
+                <a href="about.html" class="mobile-nav-link">About</a>
+                <a href="menu.html" class="mobile-nav-link">Menu</a>
+                <a href="reservations.html" class="mobile-nav-link">Reserve</a>
+                <a href="." class="mobile-nav-link">Contact</a>
+
+                <a href="menu.html" class="cta-button mobile-cta">
+                    Order Now
+                </a>
+            </div>
+        </div>
+
+    </header>
+
+    <!-- Script for Mobile Menu Toggle -->
+    <script>
+        const btn = document.getElementById('mobileMenuBtn');
+        const menu = document.getElementById('mobileMenu');
+        const iconOpen = document.getElementById('icon-open');
+        const iconClose = document.getElementById('icon-close');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('active');
+
+            if (menu.classList.contains('active')) {
+                iconOpen.style.display = 'none';
+                iconClose.style.display = 'block';
+            } else {
+                iconOpen.style.display = 'block';
+                iconClose.style.display = 'none';
+            }
+        });
+    </script>
+
+
+<meta name="generator" content="Elementor 4.4.1; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap">
+			<style>
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload),
+				.e-con.e-parent:nth-of-type(n+4):not(.e-lazyloaded):not(.e-no-lazyload) * {
+					background-image: none !important;
+				}
+				@media screen and (max-height: 1024px) {
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+3):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+				@media screen and (max-height: 640px) {
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload),
+					.e-con.e-parent:nth-of-type(n+2):not(.e-lazyloaded):not(.e-no-lazyload) * {
+						background-image: none !important;
+					}
+				}
+			</style>
+			
+
+
+
+<a class="skip-link screen-reader-text" href=".">Skip to content</a>
+
+
+<main id="content" class="site-main"><style>
+#content.site-main{max-width:none!important;padding:0!important;margin:0!important;background:#f6f3ec}
+.rv-hero{position:relative;padding:130px 5% 90px;text-align:center;color:#fff;overflow:hidden;background:linear-gradient(to bottom,rgba(20,54,33,.8),rgba(0,0,0,.88)),url('https://lunumirisa.lk/wp-content/uploads/2026/07/ChatGPT-Image-Jul-22-2026-04_37_16-PM.png') center/cover}
+.rv-hero small{display:block;color:#a3d7a8;letter-spacing:4px;text-transform:uppercase;font-weight:600;margin-bottom:12px;font-family:Poppins,sans-serif}
+.rv-hero h1{font:800 clamp(2.8rem,8vw,5.4rem)/1.05 'Abhaya Libre',serif;margin:0;text-shadow:0 10px 24px #0008}.rv-hero h1 span{color:#ff4a50}
+.rv-hero p{max-width:560px;margin:16px auto 0;color:#e6efe8;font:400 1.05rem/1.7 Poppins,sans-serif}
+.rv-hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:60px;background:linear-gradient(transparent,#f6f3ec)}
+.rv-wrap{background:#f6f3ec;font-family:Poppins,sans-serif;color:#1c2a20;padding:20px 5% 90px}
+.rv-grid{max-width:1180px;margin:auto;display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:start}
+@media(max-width:900px){.rv-grid{grid-template-columns:1fr}}
+.rv-info h2{font:800 2.4rem 'Abhaya Libre',serif;color:#143621;margin:0 0 18px}
+.rv-step{display:flex;gap:16px;margin:20px 0}.rv-step b{flex:0 0 46px;height:46px;border-radius:50%;display:grid;place-items:center;font:800 1.3rem 'Abhaya Libre',serif;color:#fff;background:linear-gradient(135deg,#c1272d,#2b8a3e);box-shadow:0 6px 16px #2b8a3e44}
+.rv-step h3{margin:0;font:800 1.45rem 'Abhaya Libre',serif;color:#143621}.rv-step p{margin:2px 0 0;color:#55645a;font-size:.95rem;line-height:1.6}
+.rv-call{margin-top:22px;padding:16px 18px;border-left:4px solid #c1272d;background:#fff;border-radius:10px;font-size:.92rem;color:#55645a}.rv-call b{color:#143621}
+.rv-card{background:#fff;border-radius:26px;padding:clamp(22px,3.4vw,40px);box-shadow:0 24px 70px #14362122;border:1px solid #e3ebe4}
+.rv-pb{display:flex;align-items:center;margin-bottom:26px}
+.rv-pb i{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:600 .85rem Poppins,sans-serif;font-style:normal;border:2px solid #cfdcd2;color:#7a8a7f;transition:.4s;background:#fff}
+.rv-pb i.on{background:#2b8a3e;border-color:#2b8a3e;color:#fff;box-shadow:0 0 0 5px #2b8a3e22}.rv-pb i.done{background:#c1272d;border-color:#c1272d;color:#fff}
+.rv-pb s{flex:1;height:3px;background:#e1e9e3;margin:0 6px;position:relative;border-radius:2px;overflow:hidden}.rv-pb s:after{content:"";position:absolute;inset:0;width:0;background:linear-gradient(90deg,#c1272d,#2b8a3e);transition:width .6s}.rv-pb s.on:after{width:100%}
+.rv-q{font:800 2rem 'Abhaya Libre',serif;color:#143621;margin:0 0 16px}
+.rv-lb{display:block;font:600 .74rem Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#2b8a3e;margin:18px 0 8px}
+.rv-bc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.rv-bo{border:2px solid #dfe8e1;border-radius:18px;overflow:hidden;background:#fff;text-align:left;padding:0;cursor:pointer;transition:.25s;font:inherit;color:inherit}
+.rv-bo img{width:100%;height:96px;object-fit:cover;background:#dfe8e1;display:block}.rv-bo div{padding:10px 12px}.rv-bo b{display:block;font:800 1.2rem 'Abhaya Libre',serif;color:#143621}.rv-bo small{color:#6a7a6f;font-size:.78rem;line-height:1.3;display:block}
+.rv-bo:hover{border-color:#2b8a3e;transform:translateY(-3px);box-shadow:0 12px 28px #2b8a3e2a}.rv-bo.on{border-color:#c1272d;box-shadow:0 0 0 4px #c1272d22;transform:translateY(-3px)}
+.rv-dates,.rv-slots{display:flex;gap:8px;flex-wrap:wrap}
+.rv-chip{border:1.5px solid #cfdcd2;background:#fff;color:#1c2a20;border-radius:999px;padding:8px 16px;font:500 .88rem Poppins,sans-serif;cursor:pointer;transition:.2s}.rv-chip:hover{border-color:#2b8a3e}.rv-chip.on{background:#2b8a3e;border-color:#2b8a3e;color:#fff}
+.rv-slots button{border:1.5px solid #cfdcd2;background:#fff;border-radius:12px;padding:9px 6px;min-width:88px;font:500 .88rem Poppins,sans-serif;cursor:pointer;transition:.2s;color:#1c2a20}.rv-slots button:hover:not(:disabled){border-color:#2b8a3e;background:#eef7f0}.rv-slots button.on{background:#c1272d;border-color:#c1272d;color:#fff}.rv-slots button:disabled{opacity:.3;cursor:not-allowed}
+.rv-st{display:inline-flex;align-items:center;border:1.5px solid #cfdcd2;border-radius:99px}.rv-st button{width:48px;height:48px;border:0;background:none;font-size:1.5rem;cursor:pointer;color:#143621}.rv-st b{min-width:44px;text-align:center;font:800 1.7rem 'Abhaya Libre',serif;color:#143621}
+.rv-f input,.rv-f textarea{width:100%;padding:13px 16px;border-radius:14px;border:1.5px solid #cfdcd2;font:400 1rem Poppins,sans-serif;margin-bottom:12px;color:#1c2a20;background:#fff;box-sizing:border-box}.rv-f input:focus,.rv-f textarea:focus{outline:0;border-color:#2b8a3e;box-shadow:0 0 0 4px #2b8a3e22}
+.rv-sum{background:#eef7f0;border:1.5px dashed #2b8a3e;border-radius:14px;padding:14px 16px;line-height:1.8;margin:6px 0 4px;font-size:.95rem}
+.rv-nv{display:flex;justify-content:space-between;gap:12px;margin-top:26px}.rv-err{color:#c1272d;min-height:22px;margin-top:10px;font-size:.9rem}.rv-err a{color:#2b8a3e;text-decoration:underline}
+.rv-btn{border:0;border-radius:999px;padding:14px 30px;font:600 1rem Poppins,sans-serif;color:#fff;cursor:pointer;background:linear-gradient(135deg,#2b8a3e,#143621);box-shadow:0 10px 24px #2b8a3e44;transition:.25s}.rv-btn:hover{transform:translateY(-2px)}.rv-btn.red{background:linear-gradient(135deg,#c1272d,#8e1a1f);box-shadow:0 10px 24px #c1272d44}.rv-btn:disabled{opacity:.6}
+.rv-ghost{border:1.5px solid #cfdcd2;background:#fff;border-radius:999px;padding:12px 22px;font:500 .95rem Poppins,sans-serif;cursor:pointer;color:#143621}
+.rv-pn{animation:rvin .45s ease}@keyframes rvin{from{opacity:0;transform:translateX(24px)}}
+.rv-ok{text-align:center}.rv-ok svg{width:110px;height:110px}.rv-ok circle,.rv-ok path{fill:none;stroke:#2b8a3e;stroke-width:4;stroke-linecap:round;stroke-dasharray:300;stroke-dashoffset:300;animation:rvd 1.1s .2s forwards}.rv-ok path{animation-delay:.8s}@keyframes rvd{to{stroke-dashoffset:0}}
+.rv-code{font:800 2.4rem 'Abhaya Libre',serif;letter-spacing:.2em;color:#c1272d}
+.rv-tl{text-align:left;margin:18px auto;max-width:340px}.rv-tl div{display:flex;gap:14px;padding:8px 0;color:#7a8a7f}.rv-tl i{flex:none;width:22px;height:22px;border-radius:50%;border:2px solid #cfdcd2;margin-top:2px;transition:.5s}.rv-tl .d{color:#1c2a20}.rv-tl .d i{background:#2b8a3e;border-color:#2b8a3e}.rv-tl .n i{border-color:#c1272d;animation:rvp 1.4s infinite}@keyframes rvp{50%{box-shadow:0 0 0 7px #c1272d33}}
+.rv-conf{font:800 1.8rem 'Abhaya Libre',serif;color:#2b8a3e;margin:6px 0}.rv-bad{color:#c1272d}
+.rv-fx{position:fixed;width:8px;height:8px;border-radius:50%;pointer-events:none;z-index:999;animation:rvfx 1.1s ease-out forwards}@keyframes rvfx{to{transform:translate(var(--dx),var(--dy)) scale(0);opacity:0}}
+</style>
+<section class="rv-hero"><small>Reservations</small><h1>Save your <span>spot.</span></h1><p>Tell us when you are coming. Our team will call you to confirm your table and time.</p></section>
+<section class="rv-wrap"><div class="rv-grid">
+<aside class="rv-info"><h2>How it works</h2>
+<div class="rv-step"><b>1</b><div><h3>Send your request</h3><p>Pick a branch, a day and a time. It takes about 30 seconds.</p></div></div>
+<div class="rv-step"><b>2</b><div><h3>We call you</h3><p>Our team phones you to confirm, and to choose your table and exact time.</p></div></div>
+<div class="rv-step"><b>3</b><div><h3>Your table is held</h3><p>Once confirmed, the table is kept for you. This page shows the details live, and we also message you on WhatsApp.</p></div></div>
+<div class="rv-call"><b>Large group or party tray?</b> Choose "Party tray" in step 3 and tell us what you need, or call us: 071 156 7267 · 070 626 7267 · 071 425 1251</div></aside>
+<div class="rv-card" id="rvCard"></div></div></section>
+<script>
+(function(){
+/* ===== EDIT ME ===== */
+var SB_URL="https://wbnnskcvltmabhycbeco.supabase.co",SB_KEY="sb_publishable_xoeh9tO7r3K3PCQbxhIJMw_9hviYnym";
+var WA="94711567267";            /* WhatsApp number used only if the booking system is unreachable */
+var OPEN="11:00",CLOSE="21:30";  /* first and last booking slot */
+var BR=[{n:"Boralesgamuwa",a:"Boralesgamuwa",i:"https://lunumirisa.lk/wp-content/uploads/2026/09/Boralasgamuwa-1.png"},{n:"Karapitiya",a:"Karapitiya, Galle",i:"https://lunumirisa.lk/wp-content/uploads/2026/09/Karapitiya-2.png"},{n:"Embuldeniya",a:"Embuldeniya",i:"wp-content/uploads/2026/09/Embuldeniya-1.jpg"}];
+/* ================== */
+var q=function(s){return document.querySelector(s)},H={apikey:SB_KEY,"Content-Type":"application/json"},API=SB_URL+"/rest/v1/reservations";
+var urlB=new URLSearchParams(location.search).get("b");
+var S={br:BR.some(function(b){return b.n==urlB})?urlB:"",date:"",time:"",party:2,kind:"Dine in",occ:"",name:"",phone:"",note:""},step=0,poll=null,done=false;
+var OCC=["No occasion","Birthday","Anniversary","Family","Business","Date night"];
+var pad=function(n){return String(n).padStart(2,"0")};
+var days=[];for(var i=0;i<14;i++){var d=new Date();d.setDate(d.getDate()+i);days.push({v:d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate()),l:i==0?"Today":i==1?"Tomorrow":d.toLocaleDateString([],{weekday:"short",day:"numeric",month:"short"})})}
+var slots=[];(function(){var a=OPEN.split(":"),b=CLOSE.split(":"),t=+a[0]*60+ +a[1],e=+b[0]*60+ +b[1];for(;t<=e;t+=30)slots.push(pad(Math.floor(t/60))+":"+pad(t%60))})();
+var f12=function(t){var p=t.split(":");return(p[0]%12||12)+":"+p[1]+" "+(p[0]>=12?"PM":"AM")};
+var when=function(){return new Date(S.date+"T"+S.time)};
+var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+function bar(){var h="";for(var i=0;i<4;i++)h+=(i?'<s class="'+(step>=i?"on":"")+'"></s>':"")+'<i class="'+(i<step?"done":i==step?"on":"")+'">'+(i<step?"✓":i+1)+"</i>";return'<div class="rv-pb">'+h+"</div>"}
 function panel(){
- if(step==0)return`<h3 class="q">Which branch?</h3><div class="bc">${LM.BR.map(b=>{const o=LM.open(b);return`<button class="bo ${S.br==b.n?"on":""}" data-br="${b.n}"><img src="${b.i}" alt="" onerror="this.style.visibility='hidden'"><div><b>${b.n}</b><small style="color:${o[1]}">${o[0]}</small></div></button>`}).join("")}</div>`;
- if(step==1){const now=Date.now();return`<h3 class="q">When?</h3><span class="lb">Day</span><div class="dates">${days.map(d=>`<button class="chip ${S.date==d.v?"on":""}" data-d="${d.v}">${d.l}</button>`).join("")}</div><span class="lb">Time</span><div class="slots">${slots.map(t=>{const past=S.date&&new Date(S.date+"T"+t).getTime()<now+36e5;return`<button data-t="${t}" class="${S.time==t?"on":""}" ${!S.date||past?"disabled":""}>${f12(t)}</button>`}).join("")}</div>${S.date?"":'<p style="color:var(--mut)">Pick a day first.</p>'}`}
- if(step==2)return`<h3 class="q">Who's coming?</h3><span class="lb">Guests</span><div class="st"><button data-p="-1" aria-label="Fewer">−</button><b>${S.party}</b><button data-p="1" aria-label="More">+</button></div><span class="lb">Type</span><div class="dates">${["Dine in","Party tray"].map(k=>`<button class="chip ${S.kind==k?"on":""}" data-k="${k}">${k}</button>`).join("")}</div><span class="lb">Occasion</span><div class="dates">${OCC.map(o=>`<button class="chip ${S.occ==o?"on":""}" data-o="${o}">${o}</button>`).join("")}</div>`;
- return`<h3 class="q">Last step</h3><div class="f"><input id="nm" placeholder="Your name" value="${S.name.replace(/"/g,"&quot;")}" autocomplete="name"><input id="ph" type="tel" placeholder="Phone number (we will call you)" value="${S.phone}" autocomplete="tel"><textarea id="nt" rows="3" placeholder="Anything we should know? (allergies, high chair, window seat…)">${S.note}</textarea></div><div class="sum"><b>${S.br}</b> · ${S.date&&when().toLocaleDateString([], {weekday:"long",day:"numeric",month:"long"})} at ${S.time&&f12(S.time)}<br>${S.party} guest${S.party>1?"s":""} · ${S.kind}${S.occ&&S.occ!="No occasion"?" · "+S.occ:""}</div>`}
-function draw(msg){$("#card").innerHTML=bar()+`<div class="pn">${panel()}</div><p class="err" id="err">${msg||""}</p><div class="nv">${step?'<button class="chip" id="bk">← Back</button>':"<span></span>"}<button class="btn ${step==3?"":"g"}" id="nx">${step==3?"Send my request":"Continue →"}</button></div>`}
-function err(m){$("#err").textContent=m;LM.sparkAt&&0}
-document.addEventListener("click",e=>{const t=e.target.closest("[data-br],[data-d],[data-t],[data-p],[data-k],[data-o],#bk,#nx");if(!t||!$("#card").contains(t)||ok)return;
+ if(step==0)return'<h3 class="rv-q">Which branch?</h3><div class="rv-bc">'+BR.map(function(b){return'<button class="rv-bo '+(S.br==b.n?"on":"")+'" data-br="'+b.n+'"><img src="'+b.i+'" alt="" onerror="this.style.visibility=\'hidden\'"><div><b>'+b.n+"</b><small>"+b.a+"</small></div></button>"}).join("")+"</div>";
+ if(step==1){var now=Date.now();return'<h3 class="rv-q">When?</h3><span class="rv-lb">Day</span><div class="rv-dates">'+days.map(function(d){return'<button class="rv-chip '+(S.date==d.v?"on":"")+'" data-d="'+d.v+'">'+d.l+"</button>"}).join("")+'</div><span class="rv-lb">Time</span><div class="rv-slots">'+slots.map(function(t){var past=S.date&&new Date(S.date+"T"+t).getTime()<now+36e5;return'<button data-t="'+t+'" class="'+(S.time==t?"on":"")+'" '+(!S.date||past?"disabled":"")+">"+f12(t)+"</button>"}).join("")+"</div>"+(S.date?"":'<p style="color:#7a8a7f;font-size:.9rem">Pick a day first.</p>')}
+ if(step==2)return'<h3 class="rv-q">Who is coming?</h3><span class="rv-lb">Guests</span><div class="rv-st"><button data-p="-1" aria-label="Fewer">−</button><b>'+S.party+'</b><button data-p="1" aria-label="More">+</button></div><span class="rv-lb">Type</span><div class="rv-dates">'+["Dine in","Party tray"].map(function(k){return'<button class="rv-chip '+(S.kind==k?"on":"")+'" data-k="'+k+'">'+k+"</button>"}).join("")+'</div><span class="rv-lb">Occasion</span><div class="rv-dates">'+OCC.map(function(o){return'<button class="rv-chip '+(S.occ==o?"on":"")+'" data-o="'+o+'">'+o+"</button>"}).join("")+"</div>";
+ return'<h3 class="rv-q">Last step</h3><div class="rv-f"><input id="rvN" placeholder="Your name" value="'+esc(S.name)+'" autocomplete="name"><input id="rvP" type="tel" placeholder="Phone number (we will call and WhatsApp you)" value="'+esc(S.phone)+'" autocomplete="tel"><textarea id="rvT" rows="3" placeholder="Anything we should know? (allergies, high chair, window seat…)">'+esc(S.note)+'</textarea></div><div class="rv-sum"><b>'+S.br+"</b> · "+when().toLocaleDateString([],{weekday:"long",day:"numeric",month:"long"})+" at "+f12(S.time)+"<br>"+S.party+" guest"+(S.party>1?"s":"")+" · "+S.kind+(S.occ&&S.occ!="No occasion"?" · "+S.occ:"")+"</div>"}
+function draw(m){q("#rvCard").innerHTML=bar()+'<div class="rv-pn">'+panel()+'</div><p class="rv-err" id="rvE">'+(m||"")+'</p><div class="rv-nv">'+(step?'<button class="rv-ghost" id="rvB">← Back</button>':"<span></span>")+'<button class="rv-btn '+(step==3?"red":"")+'" id="rvX">'+(step==3?"Send my request":"Continue →")+"</button></div>"}
+function err(m){q("#rvE").textContent=m}
+function grab(){var n=q("#rvN");if(n){S.name=n.value;S.phone=q("#rvP").value;S.note=q("#rvT").value}}
+q("#rvCard").addEventListener("click",function(e){if(done)return;var t=e.target.closest("[data-br],[data-d],[data-t],[data-p],[data-k],[data-o],#rvB,#rvX");if(!t)return;
  if(t.dataset.br){S.br=t.dataset.br;return draw()}if(t.dataset.d){S.date=t.dataset.d;S.time="";return draw()}if(t.dataset.t){S.time=t.dataset.t;return draw()}
  if(t.dataset.p){S.party=Math.max(1,Math.min(30,S.party+ +t.dataset.p));return draw()}if(t.dataset.k){S.kind=t.dataset.k;return draw()}if(t.dataset.o){S.occ=t.dataset.o;return draw()}
- if(t.id=="bk"){grab();step--;return draw()}
- if(t.id=="nx"){grab();if(step==0&&!S.br)return err("Please choose a branch.");if(step==1&&(!S.date||!S.time))return err("Please choose a day and a time.");
+ if(t.id=="rvB"){grab();step--;return draw()}
+ if(t.id=="rvX"){grab();if(step==0&&!S.br)return err("Please choose a branch.");if(step==1&&(!S.date||!S.time))return err("Please choose a day and a time.");
   if(step==3){if(S.name.trim().length<2)return err("Please enter your name.");if(S.phone.replace(/\D/g,"").length<9)return err("Please enter a phone number we can call.");if(when()<Date.now())return err("That time has passed.");return send()}
   step++;draw()}});
-let ok=false;function grab(){const n=$("#nm");if(n){S.name=n.value;S.phone=$("#ph").value;S.note=$("#nt").value}}
-async function send(){const b=$("#nx");b.disabled=true;b.textContent="Sending…";
- const body={name:S.name.trim(),phone:S.phone.trim(),branch:S.br,party:S.party,kind:S.kind,occasion:S.occ&&S.occ!="No occasion"?S.occ:null,note:S.note.trim()||null,requested_at:when().toISOString(),status:"pending"};
- try{const r=await fetch(API,{method:"POST",headers:{...H,Prefer:"return=representation"},body:JSON.stringify(body)});if(!r.ok){const tx=await r.text();throw (r.status+" "+tx.slice(0,140))}const [row]=await r.json();try{localStorage.lm_rsv=row.id}catch(e){}success(row)}
- catch(e){console.error("Reservation failed:",e);b.disabled=false;b.textContent="Send my request";const wa=`https://wa.me/${LM.WA}?text=${encodeURIComponent(`Hi Lunu Mirisa! Table request\n${body.branch} · ${S.date} ${S.time} · ${body.party} guests · ${body.kind}\nName: ${body.name}\nPhone: ${body.phone}\n${S.note}`)}`;$("#err").innerHTML=`We couldn't reach the booking system${e&&e.message?"":" ("+String(e).slice(0,160)+")"}. <a href="${wa}" target="_blank" rel="noopener" style="color:var(--g4);text-decoration:underline">Send this request on WhatsApp instead</a>.`}}
-const TL=(s)=>{const c=s=="confirmed"||s=="seated";return`<div class="d"><i></i><span>Request received</span></div><div class="${c?"d":"n"}"><i></i><span>${c?"We called you and confirmed":"We are calling you to confirm"}</span></div><div class="${c?"d":""}"><i></i><span>${c?"Your table is held":"Table and time assigned"}</span></div>`};
-function success(row){ok=true;let box=$("#card");const fmt=r=>{const c=r.status=="confirmed"&&r.table_name?`<h3 style="font-size:2rem;color:var(--g4);margin:.6rem 0">Confirmed! Table ${r.table_name} at ${new Date(r.confirmed_at||r.requested_at).toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"})}</h3>`:r.status=="declined"||r.status=="cancelled"?`<h3 style="font-size:1.8rem;color:var(--r4);margin:.6rem 0">We couldn't hold this one. Please call the branch or try another time.</h3>`:r.status=="seated"?`<h3 style="font-size:2rem;color:var(--g4)">Enjoy your meal!</h3>`:`<h3 style="font-size:1.8rem;margin:.6rem 0">Request sent. Keep this page open.</h3>`;return`<div class="ok"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52"/><path d="M36 62l16 16 32-34"/></svg>${fmt(r)}<div class="code">${String(r.id).slice(0,6).toUpperCase()}</div><div class="tl">${TL(r.status)}</div><p style="color:var(--mut)">${r.branch} · ${r.party} guest${r.party>1?"s":""} · ${new Date(r.requested_at).toLocaleString([], {weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}</p><p style="margin-top:1.4rem"><button class="chip" id="nw">Make another booking</button></p></div>`};
- box.innerHTML=fmt(row);for(let i=0;i<6;i++)setTimeout(()=>LM.sparkAt(innerWidth*Math.random(),innerHeight*.3+Math.random()*200,14),i*220);
- clearInterval(poll);poll=setInterval(async()=>{try{const r=await fetch(API+"?id=eq."+row.id+"&select=*",{headers:H,cache:"no-store"});const [n]=await r.json();if(n){const was=box.dataset.s;box.dataset.s=n.status+n.table_name+n.confirmed_at;if(was&&was!=box.dataset.s){box.innerHTML=fmt(n);LM.sparkAt(innerWidth/2,300,24);LMtoast("Your reservation was updated")}else if(!was){box.dataset.s=box.dataset.s}if(n.status!="pending"&&n.status!="confirmed")clearInterval(poll)}}catch(e){}},6000);
- box.onclick=e=>{if(e.target.id=="nw"){clearInterval(poll);try{localStorage.removeItem("lm_rsv")}catch(x){}ok=false;step=0;S.time="";box.dataset.s="";draw()}}}
-(async()=>{let id="";try{id=localStorage.lm_rsv}catch(e){}if(id){try{const r=await fetch(API+"?id=eq."+id+"&select=*",{headers:H});const [n]=await r.json();if(n&&new Date(n.requested_at)>Date.now()-72e5&&!["cancelled","noshow"].includes(n.status)){return success(n)}}catch(e){}}draw()})();
-</script></body></html>
+function send(){var b=q("#rvX");b.disabled=true;b.textContent="Sending…";
+ var body={name:S.name.trim(),phone:S.phone.trim(),branch:S.br,party:S.party,kind:S.kind,occasion:S.occ&&S.occ!="No occasion"?S.occ:null,note:S.note.trim()||null,requested_at:when().toISOString(),status:"pending"};
+ fetch(API,{method:"POST",headers:Object.assign({Prefer:"return=representation"},H),body:JSON.stringify(body)}).then(function(r){if(!r.ok)return r.text().then(function(t){throw new Error(r.status+" "+t.slice(0,140))});return r.json()}).then(function(a){try{localStorage.lm_rsv=a[0].id}catch(e){}success(a[0])}).catch(function(e){
+  console.error("Reservation failed:",e);b.disabled=false;b.textContent="Send my request";
+  var wa="https://wa.me/"+WA+"?text="+encodeURIComponent("Hi Lunu Mirisa! Table request\n"+body.branch+" · "+S.date+" "+S.time+" · "+body.party+" guests · "+body.kind+"\nName: "+body.name+"\nPhone: "+body.phone+"\n"+S.note);
+  q("#rvE").innerHTML="We could not reach the booking system ("+esc(String(e.message||e).slice(0,120))+'). <a href="'+wa+'" target="_blank" rel="noopener">Send this request on WhatsApp instead</a>.'})}
+function view(r){var c=r.status=="confirmed"&&r.table_name?'<div class="rv-conf">Confirmed! Table '+esc(r.table_name)+" at "+new Date(r.confirmed_at||r.requested_at).toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"})+"</div>":r.status=="declined"||r.status=="cancelled"?'<div class="rv-conf rv-bad">We could not hold this one. Please call the branch or try another time.</div>':r.status=="seated"?'<div class="rv-conf">Enjoy your meal!</div>':'<div class="rv-conf" style="color:#143621">Request sent. Keep this page open.</div>';
+ var ok=r.status=="confirmed"||r.status=="seated";
+ return'<div class="rv-ok"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52"/><path d="M36 62l16 16 32-34"/></svg>'+c+'<div class="rv-code">'+String(r.id).slice(0,6).toUpperCase()+'</div><div class="rv-tl"><div class="d"><i></i><span>Request received</span></div><div class="'+(ok?"d":"n")+'"><i></i><span>'+(ok?"We called you and confirmed":"We are calling you to confirm")+'</span></div><div class="'+(ok?"d":"")+'"><i></i><span>'+(ok?"Your table is held":"Table and time assigned")+'</span></div></div><p style="color:#6a7a6f">'+esc(r.branch)+" · "+r.party+" guest"+(r.party>1?"s":"")+" · "+new Date(r.requested_at).toLocaleString([],{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})+'</p><p style="margin-top:18px"><button class="rv-ghost" id="rvNew">Make another booking</button></p></div>'}
+function burst(){var col=["#c1272d","#2b8a3e","#ffd166"];for(var i=0;i<46;i++){(function(i){setTimeout(function(){var s=document.createElement("i");s.className="rv-fx";var c=col[i%3];s.style.cssText="left:"+(innerWidth*(.3+Math.random()*.4))+"px;top:"+(innerHeight*.3)+"px;background:"+c+";--dx:"+((Math.random()-.5)*400)+"px;--dy:"+(Math.random()*300-100)+"px";document.body.appendChild(s);setTimeout(function(){s.remove()},1100)},i*18)})(i)}}
+function success(row){done=true;var box=q("#rvCard");box.innerHTML=view(row);box.dataset.s="";burst();clearInterval(poll);
+ poll=setInterval(function(){fetch(API+"?id=eq."+row.id+"&select=*",{headers:H,cache:"no-store"}).then(function(r){return r.json()}).then(function(a){var n=a[0];if(!n)return;var k=n.status+"|"+n.table_name+"|"+n.confirmed_at;if(box.dataset.s&&box.dataset.s!=k){box.innerHTML=view(n);burst()}box.dataset.s=k;if(n.status!="pending"&&n.status!="confirmed")clearInterval(poll)}).catch(function(){})},6000);
+ box.onclick=function(e){if(e.target.id=="rvNew"){clearInterval(poll);try{localStorage.removeItem("lm_rsv")}catch(x){}done=false;step=0;S.time="";box.dataset.s="";draw()}}}
+var id="";try{id=localStorage.lm_rsv}catch(e){}
+if(id){fetch(API+"?id=eq."+id+"&select=*",{headers:H}).then(function(r){return r.json()}).then(function(a){var n=a[0];if(n&&new Date(n.requested_at)>Date.now()-72e5&&["cancelled","noshow"].indexOf(n.status)<0)success(n);else draw()}).catch(draw)}else draw();
+})();
+</script>
+</main>
+
+	<footer id="site-footer" class="site-footer dynamic-footer ">
+	<div class="footer-inner">
+		<div class="site-branding show-logo">
+					</div>
+
+		
+					<div class="copyright hide">
+				<p>All rights reserved</p>
+			</div>
+			</div>
+</footer>
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/hello-elementor/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lunu Mirisa - Premium Green Footer</title>
+    <!-- Fonts -->
+    <link href="../_external/fonts.googleapis.com/css2.family_Abhaya_Libre_wght_600_800_family_Poppins_wght_300_400_500_600_700_display_swap.css" rel="stylesheet">
+    
+    <style>
+        /* -----------------------
+           STRICTLY SCOPED FOOTER STYLES
+        ------------------------ */
+        
+        .lm-site-footer {
+            /* Premium Greenery Vibe + Red Palette */
+            --primary-red: #c1272d;
+            --dark-red: #9e1c21;
+            --primary-green: #2b8a3e;
+            --dark-green: #0a1f10; /* Ultra deep forest green */
+            --light-green: #4ade80; /* Vibrant accent green */
+            --text-light: #ffffff;
+            --text-dim: rgba(255, 255, 255, 0.7);
+            --border-subtle: rgba(255, 255, 255, 0.1);
+            
+            font-family: 'Poppins', sans-serif;
+            /* Rich gradient background */
+            background-color: var(--dark-green);
+            background-image: radial-gradient(circle at top left, #1a4225 0%, var(--dark-green) 100%);
+            color: var(--text-light);
+            width: 100%;
+            margin-top: 60px;
+            /* Mixing red at the top border for a bold brand statement */
+            border-top: 4px solid var(--primary-red);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Subtle background glow effect */
+        .lm-site-footer::before {
+            content: '';
+            position: absolute;
+            bottom: -150px;
+            right: -100px;
+            width: 400px;
+            height: 400px;
+            background: rgba(74, 222, 128, 0.05);
+            filter: blur(80px);
+            border-radius: 50% !important;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .lm-site-footer, 
+        .lm-site-footer *, 
+        .lm-site-footer *::before, 
+        .lm-site-footer *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        .lm-site-footer .footer-container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 70px 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 50px;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* --- Brand & Logo Section --- */
+        .lm-site-footer .footer-logo-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        /* Forced Round Logo (Overrides any external * { border-radius: 0 !important; }) */
+        .lm-site-footer .footer-logo-wrapper img.footer-logo-img {
+            height: 64px;
+            width: 64px;
+            aspect-ratio: 1 / 1;
+            border-radius: 50% !important;
+            -webkit-clip-path: circle(50% at 50% 50%);
+            clip-path: circle(50% at 50% 50%);
+            border: 2px solid rgba(74, 222, 128, 0.3);
+            padding: 2px;
+            object-fit: cover;
+            display: block;
+            flex-shrink: 0;
+            box-shadow: 0 0 15px rgba(74, 222, 128, 0.15);
+            transition: all 0.4s ease;
+        }
+
+        .lm-site-footer .footer-logo-wrapper:hover img.footer-logo-img {
+            border-color: var(--light-green);
+            transform: rotate(5deg) scale(1.05);
+            box-shadow: 0 0 20px rgba(74, 222, 128, 0.4);
+        }
+
+        .lm-site-footer .logo-text {
+            font-family: 'Abhaya Libre', serif;
+            font-weight: 800;
+            font-size: 2.2rem;
+            letter-spacing: 1px;
+            color: var(--primary-red); /* Red brand text */
+        }
+
+        .lm-site-footer .logo-text span {
+            color: var(--light-green); /* Green accent text */
+        }
+
+        .lm-site-footer .footer-brand p {
+            color: var(--text-dim);
+            line-height: 1.8;
+            font-size: 0.95rem;
+            font-weight: 300;
+        }
+
+        /* --- Footer Sections --- */
+        .lm-site-footer .footer-section h3 {
+            font-size: 1.25rem;
+            color: var(--text-light);
+            margin-bottom: 24px;
+            position: relative;
+            padding-bottom: 10px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .lm-site-footer .footer-section h3::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 3px;
+            background-color: var(--primary-red); /* Red underline */
+            border-radius: 2px !important;
+            transition: width 0.3s ease;
+        }
+        
+        .lm-site-footer .footer-section:hover h3::after {
+            width: 70px; /* Small interaction animation */
+        }
+
+        /* --- Links --- */
+        .lm-site-footer .footer-links {
+            list-style: none;
+        }
+
+        .lm-site-footer .footer-links li {
+            margin-bottom: 15px;
+        }
+
+        .lm-site-footer .footer-links a {
+            color: var(--text-dim);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-weight: 400;
+            display: inline-block;
+        }
+
+        .lm-site-footer .footer-links a:hover {
+            color: var(--primary-red); /* Turns red on hover */
+            transform: translateX(6px); /* Slides right smoothly */
+        }
+
+        /* --- Contact Details --- */
+        .lm-site-footer .footer-contact p {
+            color: var(--text-dim);
+            margin-bottom: 18px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 300;
+            transition: color 0.3s ease;
+        }
+
+        .lm-site-footer .footer-contact p:hover {
+            color: var(--light-green);
+        }
+
+        .lm-site-footer .footer-contact svg {
+            width: 20px;
+            height: 20px;
+            fill: var(--primary-red); /* Red icons */
+            flex-shrink: 0;
+        }
+
+        /* --- Bottom Bar --- */
+        .lm-site-footer .footer-bottom {
+            background-color: rgba(0, 0, 0, 0.4);
+            padding: 25px 20px;
+            border-top: 1px solid var(--border-subtle);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .lm-site-footer .footer-bottom-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            font-size: 0.9rem;
+            color: var(--text-dim);
+        }
+
+        .lm-site-footer .footer-bottom-links a {
+            color: var(--text-dim);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .lm-site-footer .footer-bottom-links a:hover {
+            color: var(--light-green);
+        }
+        
+        .lm-site-footer .footer-bottom-links .divider {
+            color: var(--border-subtle);
+        }
+
+        .lm-site-footer .creator-text {
+            font-size: 0.9rem;
+            color: var(--text-dim);
+        }
+
+        .lm-site-footer .creator-text a {
+            color: var(--primary-red); /* Mix of red */
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+            letter-spacing: 0.5px;
+        }
+
+        .lm-site-footer .creator-text a:hover {
+            color: var(--light-green);
+        }
+        
+        /* --- Responsive Design --- */
+        @media (max-width: 768px) {
+            .lm-site-footer .footer-container {
+                gap: 40px;
+                padding: 50px 20px;
+            }
+        }
+    </style>
+
+
+
+    <footer class="lm-site-footer">
+        <div class="footer-container">
+            
+            <!-- Brand Section with Logo -->
+            <div class="footer-brand">
+                <a href="home.html" style="text-decoration: none;">
+                    <div class="footer-logo-wrapper">
+                        <img class="footer-logo-img" src="wp-content/uploads/2026/07/Lunu-Mirisa-Logojpgunique_idlogo_423553-300x300-1.jpeg" alt="Lunu Mirisa Logo">
+                        <div class="logo-text">Lunu <span>Mirisa</span></div>
+                    </div>
+                </a>
+                <p>Authentic Sri Lankan flavors brought straight to your plate. Experience the true taste of tradition with our carefully crafted menu.</p>
+            </div>
+            
+            <!-- Quick Links -->
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="menu.html">Our Menu</a></li>
+                    <li><a href="reservations.html">Reserve a Table</a></li>
+                    <li><a href=".">Contact</a></li>
+                </ul>
+            </div>
+            
+            <!-- Contact Details -->
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <div class="footer-contact">
+                    <p>
+                        <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"></path></svg>
+                        බොරලැස්ගමුව | ඇඹුල්දෙණිය | කරාපිටිය
+                    </p>
+                    <p>
+                        <svg viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.03 21c.76 0 .99-.66.99-1.2v-3.43c0-.54-.45-.99-.99-.99z"></path></svg>
+                        071 156 7267 | 070 626 7267 | 071 425 1251
+                    </p>
+                    <p>
+                        <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"></path></svg>
+                        info@lunumirisa.lk
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Copyright, Legal, and Creator Bar -->
+        <div class="footer-bottom">
+            <div class="footer-bottom-links">
+                <span>© 2026 Lunu Mirisa. All rights reserved.</span>
+                <span class="divider">|</span>
+                <a href="privacy.html">Privacy Policy</a>
+                <span class="divider">|</span>
+                <a href="terms.html">Terms &amp; Conditions</a>
+            </div>
+            <div class="creator-text">
+                Created by <a href="https://creativeaura.net/" target="_blank" rel="noopener noreferrer">Creative Aura Pvt Ltd</a>
+            </div>
+        </div>
+    </footer>
+
+
+			<script>
+				( () => {
+					const lazyloadRunObserver = () => {
+						const lazyloadBackgrounds = document.querySelectorAll( `.e-con.e-parent:not(.e-lazyloaded)` );
+						const lazyloadBackgroundObserver = new IntersectionObserver( ( entries ) => {
+							entries.forEach( ( entry ) => {
+								if ( entry.isIntersecting ) {
+									let lazyloadBackground = entry.target;
+									if( lazyloadBackground ) {
+										lazyloadBackground.classList.add( 'e-lazyloaded' );
+									}
+									lazyloadBackgroundObserver.unobserve( entry.target );
+								}
+							});
+						}, { rootMargin: '200px 0px 200px 0px' } );
+						lazyloadBackgrounds.forEach( ( lazyloadBackground ) => {
+							lazyloadBackgroundObserver.observe( lazyloadBackground );
+						} );
+					};
+					const events = [
+						'DOMContentLoaded',
+						'elementor/lazyload/observe',
+					];
+					events.forEach( ( event ) => {
+						document.addEventListener( event, lazyloadRunObserver );
+					} );
+				} )();
+			</script>
+			<script data-wp-strategy="defer" defer="" id="hostinger-reach-embed-js" src="../_external/cdn-reach.hostinger.com/js/embed.js"></script>
+<script id="hello-theme-frontend-js" src="wp-content/themes/hello-elementor/assets/js/hello-frontend.ver_3.5.1.js"></script>
+<script id="elementor-webpack-runtime-js" src="wp-content/plugins/elementor/assets/js/webpack.runtime.min.ver_4.4.1.js"></script>
+<script id="elementor-frontend-modules-js" src="wp-content/plugins/elementor/assets/js/frontend-modules.min.ver_4.4.1.js"></script>
+<script id="jquery-ui-core-js-before">
+jQuery.uiBackCompat = true;
+//# sourceURL=jquery-ui-core-js-before
+</script>
+<script id="jquery-ui-core-js" src="wp-includes/js/jquery/ui/core.min.ver_1.14.2.js"></script>
+<script id="elementor-frontend-js-before">
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false,"isScriptDebug":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnX":"Share on X","pinIt":"Pin it","download":"Download","downloadImage":"Download image","fullscreen":"Fullscreen","zoom":"Zoom","share":"Share","playVideo":"Play Video","previous":"Previous","next":"Next","close":"Close","a11yCarouselPrevSlideMessage":"Previous slide","a11yCarouselNextSlideMessage":"Next slide","a11yCarouselFirstSlideMessage":"This is the first slide","a11yCarouselLastSlideMessage":"This is the last slide","a11yCarouselPaginationBulletMessage":"Go to slide"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"responsive":{"breakpoints":{"mobile":{"label":"Mobile Portrait","value":767,"default_value":767,"direction":"max","is_enabled":true},"mobile_extra":{"label":"Mobile Landscape","value":880,"default_value":880,"direction":"max","is_enabled":false},"tablet":{"label":"Tablet Portrait","value":1024,"default_value":1024,"direction":"max","is_enabled":true},"tablet_extra":{"label":"Tablet Landscape","value":1200,"default_value":1200,"direction":"max","is_enabled":false},"laptop":{"label":"Laptop","value":1366,"default_value":1366,"direction":"max","is_enabled":false},"widescreen":{"label":"Widescreen","value":2400,"default_value":2400,"direction":"min","is_enabled":false}},"hasCustomBreakpoints":false},"version":"4.4.1","is_static":false,"experimentalFeatures":{"e_font_icon_svg":true,"additional_custom_breakpoints":true,"container":true,"e_optimized_markup":true,"hello-theme-header-footer":true,"e_mcp_revision_snapshots":true,"nested-elements":true,"e_atomic_elements":true,"e_opt_in_v4":true,"import-export-customization":true},"urls":{"assets":"https:\/\/lunumirisa.lk\/wp-content\/plugins\/elementor\/assets\/","ajaxurl":"https:\/\/lunumirisa.lk\/wp-admin\/admin-ajax.php","uploadUrl":"https:\/\/lunumirisa.lk\/wp-content\/uploads"},"nonces":{"floatingButtonsClickTracking":"0968dc0ee5","atomicFormsSendForm":"8e7dda5d05"},"swiperClass":"swiper","settings":{"page":[],"editorPreferences":[]},"kit":{"active_breakpoints":["viewport_mobile","viewport_tablet"],"global_image_lightbox":"yes","lightbox_enable_counter":"yes","lightbox_enable_fullscreen":"yes","lightbox_enable_zoom":"yes","lightbox_enable_share":"yes","lightbox_title_src":"title","lightbox_description_src":"description","hello_header_logo_type":"title"},"post":{"id":13,"title":"Contact%20%E2%80%93%20lunumirisa.lk","excerpt":"","featuredImage":false}};
+//# sourceURL=elementor-frontend-js-before
+</script>
+<script id="elementor-frontend-js" src="wp-content/plugins/elementor/assets/js/frontend.min.ver_4.4.1.js"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://lunumirisa.lk/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://lunumirisa.lk/wp-includes/js/wp-emoji-loader.min.js
+</script>
+
+
+
+
+
+</body>
